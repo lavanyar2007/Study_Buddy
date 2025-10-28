@@ -29,7 +29,7 @@ python app_new.py
 
 - ✅ CSV Datasets (1000 students, 28,000+ logs)
 - ✅ ML Models (Random Forest, Gradient Boosting)
-- ❌ NO Database
+
 
 ## 🛠️ Tech Stack
 
