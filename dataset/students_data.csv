@@ -1,0 +1,1001 @@
+student_id,age,grade_level,num_subjects,subjects,hours_per_day,study_pattern,goal,performance_level,avg_score,consistency_score,completion_rate,session_duration,break_frequency,distraction_level,environment,uses_digital_tools,retention_rate
+1,24,10th,5,"Chemistry, Geography, Biology, Economics, Physics",2.3,Night,University entrance,Poor,48,44,88,45,50,10,Home,False,94
+2,24,9th,6,"History, Psychology, English, Physics, Economics, Biology",4.0,Night,Improve grades,Good,67,82,90,120,50,9,Home,True,49
+3,22,College,3,"Geography, Chemistry, English",8.7,Morning,Score 90%+,Good,81,91,96,45,50,7,Mixed,True,72
+4,21,College,5,"Biology, History, Economics, Geography, Mathematics",8.6,Afternoon,Improve grades,Good,83,50,73,60,25,1,Home,False,46
+5,25,12th,6,"Biology, Chemistry, History, English, Geography, Mathematics",9.5,Evening,University entrance,Excellent,93,60,63,45,45,7,Cafe,True,73
+6,20,11th,3,"English, Computer Science, Economics",7.3,Mixed,Improve grades,Good,98,45,70,30,30,3,Cafe,True,87
+7,19,11th,5,"Geography, Economics, English, Chemistry, Computer Science",9.1,Morning,Competitive exams,Good,85,94,59,120,60,8,Cafe,True,85
+8,15,9th,6,"English, History, Biology, Geography, Mathematics, Economics",4.0,Mixed,Score 90%+,Average,50,64,77,60,50,3,Home,False,46
+9,21,11th,6,"Physics, Biology, Psychology, Geography, Mathematics, History",8.3,Morning,Master concepts,Excellent,80,58,94,45,25,2,School,True,84
+10,24,10th,7,"Biology, Economics, Chemistry, Mathematics, Computer Science, Psychology, History",2.6,Morning,University entrance,Poor,56,96,70,60,25,4,Library,True,79
+11,20,College,5,"Psychology, History, Chemistry, Biology, Physics",7.4,Night,University entrance,Good,97,90,75,90,50,7,Cafe,True,75
+12,18,10th,4,"Geography, Physics, Chemistry, History",3.4,Evening,Master concepts,Below Average,73,61,79,60,25,10,Cafe,False,91
+13,16,9th,5,"Chemistry, History, Physics, Psychology, Geography",3.7,Mixed,University entrance,Good,62,67,100,45,60,2,Library,True,54
+14,17,11th,4,"History, Geography, Mathematics, Chemistry",6.5,Evening,Pass exams,Average,79,93,81,45,25,2,Mixed,False,90
+15,23,11th,4,"Physics, History, Mathematics, Geography",9.6,Morning,Improve grades,Good,95,68,70,60,60,4,Mixed,False,82
+16,24,College,7,"English, Computer Science, Biology, History, Economics, Psychology, Chemistry",7.5,Mixed,Improve grades,Good,85,54,94,120,30,8,Library,False,95
+17,18,10th,3,"Chemistry, Physics, English",5.2,Morning,Pass exams,Good,76,68,72,90,30,6,Library,False,87
+18,16,12th,7,"Mathematics, Physics, Psychology, Geography, Economics, Biology, History",7.8,Evening,Master concepts,Good,80,44,77,30,25,9,School,False,49
+19,16,12th,4,"Economics, Computer Science, History, English",7.1,Mixed,Competitive exams,Excellent,91,46,56,120,30,2,Cafe,True,67
+20,24,9th,6,"Psychology, Economics, English, Geography, Computer Science, History",5.2,Night,Improve grades,Good,81,43,70,45,60,1,School,True,47
+21,25,10th,5,"Psychology, Chemistry, English, Mathematics, Physics",2.5,Afternoon,Competitive exams,Poor,42,55,53,30,45,7,Home,True,81
+22,18,9th,6,"Physics, History, Mathematics, Computer Science, English, Psychology",5.3,Evening,Competitive exams,Good,73,90,77,45,45,7,Cafe,False,78
+23,23,12th,3,"Psychology, Chemistry, Economics",7.8,Mixed,Semester preparation,Good,94,93,96,60,60,5,School,False,82
+24,15,12th,4,"Economics, Psychology, Computer Science, English",7.0,Night,Competitive exams,Good,93,68,98,45,60,7,Cafe,True,88
+25,15,College,3,"Economics, Mathematics, History",4.9,Morning,Master concepts,Good,67,97,69,90,45,7,Library,True,43
+26,19,11th,6,"History, Chemistry, Psychology, Computer Science, Physics, Geography",5.8,Afternoon,Master concepts,Good,70,50,59,90,50,1,Library,True,90
+27,17,11th,5,"Physics, Biology, Mathematics, Geography, Psychology",4.1,Night,Pass exams,Good,56,75,97,90,30,8,Mixed,True,61
+28,23,9th,5,"Economics, Chemistry, English, Mathematics, Physics",3.4,Night,Score 90%+,Good,68,96,82,30,50,7,Mixed,True,60
+29,20,10th,7,"History, Physics, Chemistry, Computer Science, Mathematics, Geography, English",4.6,Mixed,Semester preparation,Average,60,88,99,30,60,4,Home,False,77
+30,24,11th,7,"Biology, Computer Science, Chemistry, Geography, Mathematics, Economics, History",4.2,Afternoon,Master concepts,Average,73,99,51,60,25,3,Cafe,True,66
+31,16,10th,7,"Physics, Geography, Biology, Chemistry, Psychology, English, Economics",3.5,Night,Master concepts,Good,66,51,65,60,50,8,School,True,64
+32,18,11th,7,"Chemistry, Geography, Physics, Computer Science, Biology, Psychology, History",9.5,Mixed,Master concepts,Good,89,62,87,30,50,1,Library,True,62
+33,19,10th,3,"Physics, Geography, Chemistry",3.9,Mixed,Pass exams,Below Average,73,79,63,90,45,2,Home,True,44
+34,17,College,7,"Chemistry, Geography, Economics, Biology, Mathematics, Physics, Psychology",4.7,Night,Master concepts,Average,66,99,83,90,30,3,Library,False,79
+35,24,11th,7,"Geography, Economics, English, Biology, Chemistry, History, Computer Science",5.0,Afternoon,Pass exams,Average,77,53,59,120,30,8,Mixed,True,56
+36,15,12th,3,"English, Psychology, Mathematics",7.9,Morning,Master concepts,Good,87,69,98,120,25,8,Library,True,76
+37,15,12th,4,"Chemistry, Biology, History, Physics",9.3,Afternoon,Semester preparation,Good,98,54,76,60,45,8,Mixed,True,84
+38,22,College,7,"Economics, Physics, Geography, Mathematics, English, Chemistry, Biology",9.7,Evening,Competitive exams,Excellent,93,76,81,30,60,10,Home,False,56
+39,21,9th,6,"Chemistry, English, Economics, History, Physics, Biology",4.5,Afternoon,Competitive exams,Below Average,64,43,99,45,30,2,Mixed,True,79
+40,21,12th,7,"Mathematics, Economics, History, Chemistry, Computer Science, Geography, Biology",8.3,Morning,Score 90%+,Excellent,97,47,97,90,30,9,Library,True,59
+41,17,College,7,"Physics, Computer Science, English, Economics, Psychology, Chemistry, Mathematics",7.6,Evening,Pass exams,Good,99,53,83,30,25,2,Cafe,False,53
+42,16,10th,7,"History, Physics, Computer Science, Geography, Mathematics, Biology, Psychology",3.8,Morning,University entrance,Good,62,80,76,45,50,6,School,True,73
+43,21,12th,4,"Psychology, Physics, History, Geography",9.4,Night,Improve grades,Good,97,65,74,45,45,2,Cafe,True,70
+44,16,10th,5,"Economics, Psychology, Chemistry, Computer Science, Biology",4.0,Mixed,Score 90%+,Below Average,51,70,50,30,60,2,Cafe,True,73
+45,21,9th,4,"Geography, History, Physics, Economics",3.4,Evening,Competitive exams,Good,72,90,70,90,60,7,Cafe,True,63
+46,25,10th,4,"Psychology, Economics, History, Biology",4.5,Afternoon,Improve grades,Good,75,81,51,45,25,8,School,True,77
+47,21,College,7,"Computer Science, Chemistry, Psychology, Mathematics, Geography, English, Physics",9.7,Evening,Master concepts,Good,85,62,70,45,25,4,Cafe,True,87
+48,19,College,4,"Psychology, Computer Science, Physics, History",7.1,Night,Master concepts,Excellent,81,84,59,90,30,10,School,True,40
+49,22,9th,6,"Geography, Economics, English, Chemistry, Physics, History",5.2,Morning,Improve grades,Average,80,80,88,60,25,5,Library,False,83
+50,15,9th,3,"Physics, Psychology, Mathematics",3.6,Night,Semester preparation,Average,68,57,92,45,50,6,School,True,88
+51,18,10th,4,"History, Geography, English, Physics",2.5,Evening,Master concepts,Poor,46,96,70,60,60,8,Mixed,True,41
+52,19,10th,5,"Psychology, History, Economics, Biology, Computer Science",5.6,Evening,Score 90%+,Average,75,97,79,30,50,2,Mixed,False,92
+53,25,11th,5,"Physics, Mathematics, Psychology, English, Computer Science",8.2,Evening,Score 90%+,Good,90,54,73,120,60,1,School,False,70
+54,23,11th,7,"History, Biology, Computer Science, Physics, Mathematics, Geography, Psychology",4.5,Evening,Master concepts,Below Average,75,68,68,120,60,1,Cafe,False,53
+55,22,9th,6,"Biology, Computer Science, English, History, Chemistry, Geography",4.1,Mixed,Semester preparation,Average,61,46,69,120,60,6,Home,True,70
+56,25,College,5,"Biology, Economics, Computer Science, English, History",10.0,Afternoon,Score 90%+,Good,85,67,95,120,60,4,Cafe,True,67
+57,25,11th,3,"Chemistry, Psychology, Biology",4.1,Evening,Score 90%+,Below Average,69,83,68,90,30,1,Mixed,True,47
+58,16,10th,4,"Biology, Geography, Chemistry, Computer Science",5.1,Mixed,Semester preparation,Good,78,94,58,90,45,9,Home,True,50
+59,20,9th,4,"Geography, Physics, Chemistry, Mathematics",4.1,Evening,Master concepts,Good,65,57,80,45,45,10,Mixed,False,45
+60,17,11th,7,"English, Geography, Economics, Physics, Chemistry, Psychology, Computer Science",6.4,Night,Semester preparation,Good,79,77,80,90,60,6,Library,False,55
+61,15,11th,7,"History, Biology, Computer Science, Physics, Economics, English, Psychology",9.7,Mixed,Master concepts,Excellent,100,55,51,90,60,3,Home,True,77
+62,23,10th,5,"Biology, English, Physics, Geography, Computer Science",3.3,Mixed,Improve grades,Average,72,88,88,45,50,2,Cafe,False,57
+63,24,9th,4,"Psychology, English, Geography, Biology",3.1,Afternoon,Score 90%+,Average,60,100,53,45,25,10,Home,True,53
+64,16,9th,6,"Computer Science, Psychology, History, English, Biology, Geography",4.0,Night,Pass exams,Good,58,52,58,60,25,9,School,True,53
+65,16,12th,6,"History, Mathematics, Physics, English, Economics, Chemistry",4.6,Mixed,Semester preparation,Average,68,46,61,90,25,8,Home,False,59
+66,20,9th,3,"Physics, Economics, Geography",3.5,Mixed,Master concepts,Average,61,62,81,45,60,5,Library,False,83
+67,19,College,4,"Psychology, Chemistry, History, Mathematics",7.5,Evening,Pass exams,Excellent,98,86,55,90,60,1,Home,False,62
+68,15,9th,6,"Economics, Geography, English, Computer Science, Physics, Psychology",3.3,Night,University entrance,Good,59,70,70,45,50,1,School,False,53
+69,16,12th,7,"Geography, Biology, Economics, Chemistry, History, Psychology, Physics",4.6,Evening,Master concepts,Below Average,51,82,73,90,45,7,Library,False,71
+70,22,11th,5,"Computer Science, Physics, Biology, English, Chemistry",8.3,Night,Competitive exams,Good,97,66,70,90,30,2,Cafe,False,67
+71,24,10th,3,"Geography, English, Mathematics",4.2,Afternoon,Semester preparation,Good,71,85,92,45,25,4,Cafe,False,77
+72,18,College,6,"Biology, Economics, Mathematics, Geography, Physics, English",9.2,Morning,Semester preparation,Good,91,74,75,90,30,4,Library,True,67
+73,21,12th,6,"History, Chemistry, Computer Science, Geography, Mathematics, English",9.6,Evening,Improve grades,Good,81,69,100,60,60,2,Home,False,63
+74,15,10th,7,"English, Physics, Mathematics, Chemistry, Computer Science, History, Psychology",4.7,Night,Improve grades,Below Average,75,54,57,45,30,7,Mixed,True,79
+75,24,10th,3,"Physics, Mathematics, Economics",3.7,Morning,Improve grades,Below Average,52,64,55,30,25,6,School,True,42
+76,22,11th,4,"Mathematics, Psychology, English, Computer Science",8.5,Night,Pass exams,Excellent,99,77,69,90,45,7,Library,True,95
+77,21,College,3,"Geography, English, Mathematics",8.3,Night,Master concepts,Excellent,83,98,91,30,50,10,Mixed,False,44
+78,22,10th,3,"English, Mathematics, Geography",3.2,Mixed,Semester preparation,Below Average,74,70,91,30,45,9,Cafe,False,93
+79,21,College,7,"Computer Science, English, Chemistry, History, Physics, Mathematics, Economics",9.0,Mixed,University entrance,Excellent,81,93,98,60,60,4,Mixed,True,46
+80,21,10th,3,"Mathematics, Physics, Geography",3.2,Mixed,Competitive exams,Below Average,56,64,52,90,50,3,School,True,79
+81,15,12th,6,"Biology, Geography, Psychology, History, Economics, English",4.9,Night,Competitive exams,Below Average,69,91,92,120,25,3,Mixed,False,72
+82,21,9th,5,"Biology, Mathematics, Physics, Economics, Chemistry",2.7,Evening,Improve grades,Poor,48,63,79,60,50,6,School,False,44
+83,20,9th,5,"Economics, Geography, Chemistry, History, Psychology",2.1,Morning,Score 90%+,Below Average,50,56,92,90,25,2,Mixed,True,46
+84,16,10th,4,"Economics, Geography, History, Biology",2.9,Mixed,Master concepts,Below Average,35,55,77,90,60,7,School,True,86
+85,22,9th,5,"Geography, History, English, Economics, Mathematics",5.7,Mixed,Semester preparation,Good,73,97,64,60,50,4,Cafe,True,70
+86,18,12th,3,"Psychology, Chemistry, Physics",5.9,Morning,University entrance,Good,84,92,96,30,60,10,Mixed,True,85
+87,17,College,7,"Computer Science, Psychology, History, Mathematics, Chemistry, English, Physics",7.3,Morning,Competitive exams,Good,95,44,87,60,30,2,Mixed,False,48
+88,23,9th,6,"Geography, Computer Science, English, Physics, Chemistry, Biology",2.7,Morning,University entrance,Poor,48,60,52,90,60,1,Library,True,53
+89,19,9th,4,"Mathematics, Psychology, Economics, Computer Science",3.9,Mixed,Competitive exams,Below Average,54,81,92,120,50,2,Library,False,93
+90,22,12th,3,"History, English, Economics",9.3,Evening,Pass exams,Excellent,95,100,62,120,60,7,Home,False,53
+91,25,12th,3,"History, Physics, English",7.3,Mixed,Pass exams,Good,82,50,98,90,50,9,School,False,40
+92,25,10th,5,"Computer Science, Mathematics, Geography, Psychology, Physics",3.9,Afternoon,Competitive exams,Average,68,88,59,30,30,9,School,False,62
+93,25,10th,6,"Psychology, Mathematics, Computer Science, Biology, Economics, English",4.6,Evening,Score 90%+,Average,55,77,90,90,45,9,Library,False,50
+94,15,College,3,"English, Geography, Physics",7.1,Mixed,Master concepts,Good,88,96,90,45,30,1,Library,True,73
+95,21,11th,5,"Mathematics, History, Physics, Geography, Computer Science",6.6,Afternoon,University entrance,Average,78,47,91,60,45,4,School,False,43
+96,25,College,4,"Psychology, English, Chemistry, History",8.4,Afternoon,Score 90%+,Good,95,57,60,120,60,9,Cafe,True,80
+97,17,12th,7,"English, Physics, History, Chemistry, Economics, Computer Science, Geography",5.1,Evening,Score 90%+,Average,78,96,87,90,25,1,Home,False,93
+98,24,11th,3,"Geography, Economics, Computer Science",4.5,Evening,Master concepts,Below Average,53,71,88,45,45,8,Library,True,64
+99,16,12th,4,"History, Geography, Mathematics, Physics",7.3,Afternoon,Competitive exams,Excellent,97,88,54,60,45,6,Mixed,True,79
+100,20,10th,3,"Economics, Mathematics, Geography",5.9,Afternoon,Competitive exams,Average,84,48,58,60,25,8,Cafe,False,75
+101,23,College,5,"History, Economics, Biology, Mathematics, Psychology",9.8,Evening,University entrance,Good,83,99,53,30,50,1,Cafe,True,88
+102,20,College,3,"Physics, English, Economics",8.6,Evening,Master concepts,Good,95,51,64,90,30,6,Cafe,True,83
+103,25,12th,4,"Physics, Mathematics, Biology, History",5.5,Evening,Score 90%+,Good,76,41,57,30,30,2,School,True,68
+104,18,10th,7,"Geography, Computer Science, Mathematics, Chemistry, English, Physics, History",3.8,Mixed,Score 90%+,Below Average,59,98,87,120,50,9,Home,True,63
+105,23,10th,4,"Computer Science, Mathematics, Geography, Economics",5.0,Night,Score 90%+,Average,82,88,58,45,25,7,School,False,46
+106,25,10th,6,"Geography, Psychology, Computer Science, Physics, Biology, Chemistry",4.7,Night,Semester preparation,Below Average,58,90,78,60,50,9,School,False,64
+107,22,12th,6,"Biology, Geography, Chemistry, Economics, History, Computer Science",6.1,Night,Master concepts,Good,74,92,83,45,50,8,Home,False,89
+108,25,10th,7,"Physics, Mathematics, Computer Science, History, Biology, Geography, Psychology",4.1,Morning,Competitive exams,Below Average,60,90,66,90,45,8,Cafe,False,41
+109,25,College,3,"Mathematics, English, History",7.1,Morning,University entrance,Good,97,72,86,120,45,2,Mixed,False,40
+110,21,College,7,"Computer Science, Geography, English, Psychology, Mathematics, Physics, History",8.6,Mixed,Score 90%+,Good,83,89,55,90,50,8,Mixed,False,65
+111,25,11th,7,"History, English, Biology, Psychology, Computer Science, Physics, Geography",8.4,Morning,Score 90%+,Good,93,55,72,120,45,4,Library,True,87
+112,25,11th,7,"Mathematics, Geography, Psychology, English, Computer Science, Biology, Physics",5.1,Morning,Master concepts,Good,69,43,61,90,30,10,Cafe,False,68
+113,24,College,7,"Mathematics, Computer Science, Biology, History, Chemistry, Psychology, Physics",4.9,Morning,Improve grades,Below Average,66,99,99,60,60,10,Mixed,True,49
+114,21,11th,7,"Biology, History, Mathematics, Physics, Economics, Geography, English",7.3,Night,Improve grades,Good,99,73,91,60,60,10,Home,True,86
+115,25,College,5,"Physics, History, Biology, Psychology, Economics",7.1,Evening,Semester preparation,Good,82,76,66,30,45,9,Library,True,74
+116,16,10th,7,"Computer Science, History, English, Chemistry, Mathematics, Biology, Geography",5.7,Night,Improve grades,Good,77,53,54,120,45,2,Mixed,False,63
+117,20,11th,5,"Computer Science, Physics, Biology, Chemistry, Geography",7.5,Mixed,Master concepts,Good,89,54,89,120,45,6,Home,True,60
+118,17,12th,3,"Mathematics, English, Psychology",8.1,Evening,Score 90%+,Excellent,80,75,87,90,30,4,Cafe,False,75
+119,21,12th,6,"History, Psychology, Geography, English, Computer Science, Biology",8.3,Afternoon,Pass exams,Excellent,95,72,84,30,30,10,School,False,69
+120,19,9th,5,"Biology, Geography, Chemistry, Economics, Physics",2.8,Mixed,Score 90%+,Poor,53,87,57,30,45,2,Home,True,80
+121,24,9th,5,"English, Economics, Mathematics, Physics, Computer Science",5.1,Night,Competitive exams,Good,73,79,82,30,45,4,Library,True,87
+122,16,10th,4,"Physics, Economics, Mathematics, Computer Science",4.3,Afternoon,Master concepts,Below Average,52,67,75,90,60,8,Library,False,81
+123,25,12th,4,"Geography, History, Computer Science, English",7.8,Morning,Score 90%+,Excellent,85,52,71,90,45,3,Cafe,False,45
+124,19,College,6,"Chemistry, Economics, Physics, Biology, Geography, English",7.0,Evening,Improve grades,Good,98,99,94,30,30,6,Library,True,58
+125,16,10th,4,"Computer Science, Geography, Biology, Mathematics",4.0,Night,Score 90%+,Average,72,70,79,90,45,4,Home,False,91
+126,19,College,7,"Chemistry, English, Geography, Mathematics, History, Economics, Psychology",4.6,Afternoon,Master concepts,Average,71,78,75,90,25,9,Mixed,False,73
+127,15,11th,5,"Geography, Physics, English, Psychology, Chemistry",6.2,Night,University entrance,Average,82,94,93,90,45,9,Cafe,False,94
+128,15,12th,6,"Psychology, Chemistry, History, English, Computer Science, Biology",9.4,Evening,Competitive exams,Excellent,85,41,74,45,60,5,School,False,68
+129,23,10th,6,"Psychology, Chemistry, Economics, Computer Science, Physics, Biology",4.3,Afternoon,Competitive exams,Below Average,57,40,91,90,25,1,Home,True,94
+130,20,10th,6,"Biology, Geography, Chemistry, Psychology, History, Mathematics",4.3,Morning,Competitive exams,Good,58,59,71,60,45,6,Library,False,78
+131,17,9th,7,"English, History, Economics, Biology, Physics, Psychology, Chemistry",5.0,Afternoon,Improve grades,Good,75,66,59,120,45,1,Cafe,True,84
+132,24,12th,4,"Mathematics, English, Physics, Computer Science",9.0,Evening,Improve grades,Excellent,88,67,63,60,30,10,Home,True,64
+133,17,College,4,"Biology, History, Economics, Chemistry",7.1,Mixed,Competitive exams,Good,89,40,98,120,30,3,Library,False,53
+134,16,College,5,"English, Psychology, Physics, Computer Science, Economics",5.8,Afternoon,Pass exams,Good,76,71,54,120,45,4,School,False,80
+135,16,12th,5,"Biology, History, Physics, English, Chemistry",7.8,Night,Competitive exams,Excellent,94,78,58,90,25,5,Cafe,False,59
+136,18,College,4,"Mathematics, Psychology, Biology, Economics",4.8,Morning,Improve grades,Good,72,75,56,120,60,8,Cafe,False,84
+137,22,11th,7,"Computer Science, Economics, Biology, Physics, Geography, English, Psychology",8.1,Evening,Improve grades,Excellent,98,42,69,90,30,2,School,False,94
+138,24,College,4,"Economics, Mathematics, Psychology, Computer Science",8.6,Night,Semester preparation,Excellent,100,70,98,90,50,6,School,True,92
+139,19,12th,5,"Psychology, History, Mathematics, Chemistry, Physics",7.5,Evening,Master concepts,Good,89,94,100,30,50,8,Home,True,87
+140,18,11th,3,"Geography, Computer Science, Economics",9.9,Mixed,Pass exams,Good,90,52,50,30,30,8,Cafe,False,48
+141,20,11th,5,"English, Psychology, Geography, Physics, Mathematics",9.6,Night,Competitive exams,Good,90,100,82,90,25,2,School,True,82
+142,19,9th,3,"Computer Science, Mathematics, Physics",2.8,Night,Score 90%+,Below Average,57,60,93,30,30,8,Cafe,False,64
+143,22,10th,5,"Psychology, Chemistry, Economics, History, Physics",2.1,Evening,University entrance,Poor,41,98,50,45,50,3,Home,True,48
+144,24,12th,7,"Physics, Biology, Geography, Economics, Psychology, English, Computer Science",5.6,Mixed,University entrance,Good,67,80,64,45,25,6,School,True,78
+145,22,College,7,"Mathematics, Psychology, Computer Science, Geography, Physics, English, Economics",6.3,Night,Master concepts,Good,80,70,91,45,60,5,School,False,87
+146,19,College,5,"History, Geography, Mathematics, Physics, Computer Science",8.8,Mixed,University entrance,Excellent,80,90,64,60,50,2,School,True,48
+147,25,College,3,"Computer Science, Geography, Economics",7.5,Mixed,University entrance,Good,87,77,91,30,45,4,Home,False,56
+148,22,11th,7,"Physics, Computer Science, Chemistry, English, Geography, Psychology, Mathematics",4.0,Evening,Competitive exams,Below Average,69,78,90,30,60,4,Mixed,True,45
+149,22,12th,7,"History, Mathematics, Physics, English, Economics, Biology, Psychology",5.8,Evening,Master concepts,Good,66,73,50,60,25,6,Mixed,False,68
+150,22,College,7,"English, Mathematics, Chemistry, Biology, Psychology, Physics, History",4.3,Afternoon,University entrance,Good,54,47,75,30,25,4,Mixed,False,74
+151,15,College,6,"Biology, Psychology, Computer Science, Mathematics, History, Chemistry",4.7,Evening,Improve grades,Below Average,75,90,92,120,50,1,Mixed,False,70
+152,22,12th,5,"Geography, Biology, Chemistry, English, Mathematics",5.0,Afternoon,Score 90%+,Average,66,58,61,45,30,2,Mixed,True,53
+153,19,10th,5,"Biology, Geography, Chemistry, English, History",5.2,Afternoon,Competitive exams,Average,80,93,56,120,45,7,Cafe,True,59
+154,24,11th,7,"Psychology, English, Chemistry, Computer Science, Geography, Biology, Economics",5.1,Evening,University entrance,Good,73,69,69,30,25,2,Cafe,True,92
+155,16,9th,6,"Physics, History, Computer Science, Biology, Chemistry, English",2.5,Night,Competitive exams,Average,41,44,81,45,30,8,School,True,81
+156,18,9th,5,"Psychology, Computer Science, Mathematics, Economics, Physics",2.7,Mixed,University entrance,Average,45,82,86,90,50,6,Mixed,True,61
+157,21,11th,3,"Computer Science, History, Physics",7.1,Evening,Score 90%+,Good,88,99,84,60,50,7,Cafe,False,78
+158,16,11th,5,"Geography, Chemistry, Biology, Mathematics, English",5.9,Evening,Score 90%+,Average,76,47,51,60,50,2,Home,False,65
+159,16,11th,4,"Computer Science, Physics, Geography, History",4.9,Night,Semester preparation,Good,71,47,100,30,30,6,Library,True,79
+160,16,10th,5,"History, Biology, Geography, English, Physics",4.3,Evening,Score 90%+,Below Average,61,48,66,90,30,8,Library,True,66
+161,15,12th,4,"Biology, Psychology, Economics, Geography",7.3,Morning,Competitive exams,Good,93,67,85,120,30,4,Library,False,93
+162,20,College,5,"Psychology, Mathematics, Physics, Chemistry, Geography",7.4,Mixed,Competitive exams,Good,90,80,53,30,45,3,School,True,78
+163,15,11th,3,"Chemistry, Computer Science, Physics",7.3,Night,Score 90%+,Good,82,64,96,45,60,3,Mixed,False,70
+164,18,9th,3,"Geography, Biology, Mathematics",2.4,Mixed,Improve grades,Poor,35,60,50,120,30,5,Home,True,51
+165,25,10th,3,"Physics, Psychology, Economics",5.6,Morning,Pass exams,Good,67,87,85,90,50,5,School,False,85
+166,21,10th,3,"Geography, Physics, Economics",3.6,Night,Pass exams,Below Average,52,95,78,60,45,5,Library,True,41
+167,21,11th,4,"Psychology, Economics, Geography, Physics",6.1,Evening,Competitive exams,Good,66,59,99,60,45,9,Home,True,71
+168,16,11th,5,"Geography, Physics, Biology, English, Economics",7.4,Afternoon,Semester preparation,Good,97,52,100,45,45,8,Library,False,88
+169,24,10th,6,"English, History, Psychology, Geography, Computer Science, Biology",4.5,Night,Pass exams,Average,60,95,52,30,25,3,Library,False,58
+170,24,9th,3,"Psychology, Chemistry, Computer Science",5.2,Morning,Pass exams,Good,77,81,78,45,50,7,Cafe,False,89
+171,20,10th,5,"English, Physics, Geography, History, Mathematics",5.0,Morning,Competitive exams,Good,80,53,93,120,50,4,Library,True,40
+172,22,10th,4,"Biology, Psychology, Economics, Computer Science",2.0,Night,University entrance,Below Average,39,81,89,60,45,4,School,True,42
+173,24,College,5,"History, Computer Science, Mathematics, Economics, English",7.7,Morning,Competitive exams,Good,80,99,60,45,25,8,School,True,61
+174,22,12th,6,"History, Psychology, Physics, Biology, Chemistry, English",6.6,Mixed,Master concepts,Good,81,98,75,45,30,2,Library,False,49
+175,20,12th,3,"Psychology, Mathematics, History",7.9,Evening,University entrance,Excellent,86,78,84,90,60,5,Home,True,70
+176,22,College,7,"Biology, Economics, Physics, Chemistry, History, Geography, Computer Science",8.7,Morning,Improve grades,Good,89,77,82,45,45,6,Home,True,74
+177,22,11th,3,"Psychology, Biology, History",8.4,Afternoon,Score 90%+,Good,83,98,56,120,50,9,School,False,58
+178,18,9th,6,"Computer Science, Psychology, Biology, History, Geography, Chemistry",3.5,Morning,Score 90%+,Below Average,70,78,99,60,45,7,Library,False,90
+179,15,9th,3,"English, Psychology, History",2.9,Evening,University entrance,Poor,43,62,54,60,25,3,Home,True,88
+180,22,9th,4,"Chemistry, Mathematics, English, History",4.3,Afternoon,Master concepts,Average,66,66,100,90,50,5,Mixed,False,62
+181,16,9th,6,"Mathematics, English, Biology, Physics, Psychology, Geography",5.2,Evening,Master concepts,Average,65,91,98,90,25,6,Library,True,69
+182,25,10th,5,"Psychology, Biology, Computer Science, Physics, Economics",5.3,Afternoon,Pass exams,Good,82,98,69,30,45,2,School,False,89
+183,15,9th,5,"Biology, Psychology, Chemistry, Computer Science, Economics",5.4,Mixed,Competitive exams,Good,84,78,89,45,60,1,School,True,42
+184,23,College,6,"Chemistry, Mathematics, History, English, Biology, Economics",6.6,Evening,Competitive exams,Average,67,80,82,90,25,8,Home,False,84
+185,18,11th,4,"Chemistry, Biology, Geography, Computer Science",4.3,Morning,Semester preparation,Below Average,73,78,93,120,50,3,School,True,72
+186,23,10th,4,"English, Chemistry, Economics, Physics",4.3,Afternoon,Improve grades,Good,65,89,59,120,50,5,Library,False,64
+187,19,10th,5,"Biology, Geography, History, Psychology, English",5.3,Evening,Master concepts,Good,67,61,86,90,25,6,Mixed,False,65
+188,24,9th,6,"Economics, Physics, Psychology, Mathematics, Geography, Computer Science",2.9,Evening,Master concepts,Poor,43,73,85,120,45,2,Home,False,68
+189,15,12th,3,"English, Computer Science, Biology",4.2,Evening,Pass exams,Good,74,54,57,45,25,6,Library,True,75
+190,21,9th,4,"Physics, Psychology, Computer Science, Economics",3.5,Afternoon,Competitive exams,Below Average,65,59,77,120,30,8,School,False,71
+191,19,College,3,"Mathematics, Economics, Biology",6.4,Morning,Improve grades,Average,74,66,54,90,30,4,Mixed,True,55
+192,16,10th,6,"English, Psychology, Mathematics, Biology, Economics, Chemistry",5.4,Evening,Pass exams,Average,77,56,83,30,45,5,Cafe,True,94
+193,15,10th,7,"Economics, Geography, Chemistry, Biology, English, Psychology, History",4.7,Mixed,Pass exams,Good,52,100,79,90,60,1,Home,True,81
+194,18,11th,7,"Geography, Psychology, Computer Science, History, Mathematics, Physics, Biology",4.2,Afternoon,Improve grades,Below Average,67,42,58,60,25,3,Home,False,42
+195,21,12th,6,"Biology, Geography, History, Psychology, Economics, English",4.7,Morning,Master concepts,Good,66,46,73,60,30,8,Cafe,False,78
+196,25,11th,3,"Economics, Geography, English",9.9,Night,Master concepts,Excellent,96,79,67,90,45,2,Home,True,53
+197,15,11th,6,"Mathematics, Physics, History, Geography, Economics, Chemistry",6.2,Night,Competitive exams,Good,81,87,54,90,25,5,Library,True,62
+198,18,College,7,"Chemistry, Geography, Mathematics, Economics, Biology, Physics, Computer Science",5.7,Morning,Competitive exams,Average,80,43,53,30,45,6,Mixed,False,48
+199,22,12th,5,"Chemistry, Geography, English, History, Economics",6.1,Afternoon,Score 90%+,Good,75,62,59,30,25,10,Mixed,False,82
+200,16,College,5,"Psychology, Chemistry, Mathematics, English, Geography",8.9,Afternoon,Improve grades,Excellent,95,40,73,60,25,1,Home,False,50
+201,20,12th,5,"Biology, Economics, Physics, English, Computer Science",6.0,Afternoon,University entrance,Average,84,68,94,90,30,3,School,True,40
+202,17,9th,5,"Psychology, Mathematics, Chemistry, History, Economics",6.0,Evening,Score 90%+,Good,83,81,97,120,45,5,Home,False,68
+203,23,9th,3,"Psychology, Computer Science, Physics",3.6,Afternoon,Score 90%+,Good,61,62,55,30,45,10,Home,True,53
+204,22,12th,3,"Biology, Economics, English",5.5,Evening,Improve grades,Average,66,94,100,90,25,9,School,True,53
+205,15,10th,6,"Psychology, Physics, Biology, Computer Science, History, Geography",5.5,Mixed,Improve grades,Average,71,54,94,120,60,3,Cafe,False,76
+206,15,11th,3,"Geography, Physics, English",6.3,Afternoon,University entrance,Good,73,49,81,90,60,2,Cafe,True,52
+207,23,9th,3,"Geography, Physics, Mathematics",4.1,Mixed,Improve grades,Below Average,68,40,51,90,50,5,Cafe,True,81
+208,17,10th,3,"Mathematics, History, Economics",4.1,Night,Competitive exams,Good,52,72,90,60,30,3,School,False,92
+209,15,12th,3,"Psychology, Biology, Chemistry",7.9,Evening,Semester preparation,Excellent,84,74,75,120,25,8,School,True,70
+210,21,11th,4,"English, Economics, Physics, Mathematics",4.6,Evening,Score 90%+,Average,65,65,76,45,50,10,Mixed,True,77
+211,23,9th,6,"History, Physics, Geography, Psychology, Computer Science, Mathematics",4.8,Night,University entrance,Below Average,56,100,70,90,50,6,Mixed,True,42
+212,16,9th,3,"Computer Science, Psychology, Chemistry",3.7,Night,University entrance,Average,64,97,64,60,45,9,Home,True,84
+213,19,10th,7,"Physics, Biology, History, Economics, Chemistry, Geography, English",2.6,Mixed,Pass exams,Poor,39,86,53,30,30,3,Mixed,True,90
+214,20,College,6,"Mathematics, History, Economics, Computer Science, Geography, Biology",8.5,Morning,Master concepts,Good,100,79,63,30,30,4,Cafe,False,77
+215,21,10th,4,"Computer Science, Economics, Geography, Psychology",6.0,Morning,Competitive exams,Good,65,40,78,90,25,4,Home,True,45
+216,21,12th,5,"Economics, English, Computer Science, Chemistry, Biology",5.9,Evening,Score 90%+,Good,81,57,50,60,60,10,School,False,88
+217,15,College,7,"Mathematics, Economics, English, Chemistry, Physics, Computer Science, History",5.6,Afternoon,Pass exams,Average,68,69,66,45,25,6,Library,True,93
+218,17,11th,6,"History, Physics, Computer Science, English, Economics, Chemistry",7.2,Afternoon,Master concepts,Good,94,92,61,90,50,9,Home,False,62
+219,21,12th,7,"English, Geography, History, Chemistry, Physics, Economics, Biology",10.0,Mixed,Competitive exams,Good,84,53,52,120,45,5,Mixed,False,67
+220,19,College,3,"Mathematics, English, Economics",8.9,Night,Master concepts,Excellent,89,63,70,90,60,3,Cafe,False,83
+221,21,College,3,"Physics, Geography, Mathematics",4.9,Evening,Pass exams,Below Average,72,46,87,30,25,9,Cafe,False,52
+222,23,9th,6,"English, Computer Science, History, Physics, Economics, Geography",2.5,Morning,Master concepts,Average,36,96,75,90,60,7,Cafe,False,61
+223,15,11th,4,"Economics, History, Mathematics, Biology",8.4,Night,University entrance,Good,92,93,90,30,60,10,Home,False,62
+224,24,9th,3,"Geography, English, Economics",2.9,Mixed,Improve grades,Below Average,36,58,55,60,45,7,Home,True,82
+225,22,10th,6,"History, Geography, English, Biology, Physics, Computer Science",2.8,Morning,Competitive exams,Poor,36,80,89,30,30,8,Library,False,74
+226,17,12th,5,"Psychology, Chemistry, Physics, English, Computer Science",4.4,Evening,Competitive exams,Below Average,52,62,93,120,50,3,School,True,74
+227,22,9th,4,"English, Psychology, Chemistry, Mathematics",3.1,Afternoon,University entrance,Below Average,70,85,83,120,60,2,School,True,77
+228,25,9th,7,"Biology, Geography, History, Psychology, Chemistry, Economics, English",5.6,Afternoon,Competitive exams,Average,84,92,69,30,45,8,Mixed,False,64
+229,17,9th,5,"Chemistry, Biology, Geography, History, Computer Science",5.8,Afternoon,Semester preparation,Good,66,98,84,30,50,6,Library,False,44
+230,17,12th,7,"English, Biology, Physics, Economics, Geography, Computer Science, Mathematics",5.5,Night,Competitive exams,Good,82,80,77,60,30,8,Library,False,79
+231,17,10th,7,"Biology, Physics, Computer Science, Psychology, Geography, English, Chemistry",3.0,Evening,Competitive exams,Good,63,83,55,60,60,9,Mixed,True,92
+232,16,10th,7,"Physics, Geography, Mathematics, Biology, Chemistry, Economics, Computer Science",2.8,Afternoon,Competitive exams,Average,55,50,52,120,45,7,Cafe,True,62
+233,20,10th,7,"Economics, History, Mathematics, Psychology, Biology, English, Geography",2.7,Evening,Score 90%+,Average,59,71,57,90,30,6,Library,False,61
+234,15,10th,3,"Biology, History, Psychology",5.4,Mixed,University entrance,Good,78,55,95,60,30,9,Mixed,True,70
+235,17,12th,6,"Psychology, History, Mathematics, Biology, Chemistry, Computer Science",5.5,Night,Pass exams,Good,75,92,93,30,25,10,Library,True,64
+236,15,11th,7,"Biology, Chemistry, Mathematics, Economics, Physics, Computer Science, Psychology",5.6,Night,University entrance,Good,71,74,90,90,30,1,Home,True,40
+237,22,12th,7,"Economics, History, Mathematics, English, Psychology, Chemistry, Computer Science",4.3,Evening,Improve grades,Below Average,72,99,77,120,45,8,Home,True,72
+238,24,10th,5,"Mathematics, English, History, Geography, Psychology",3.5,Evening,Master concepts,Good,58,86,62,45,25,3,Cafe,False,93
+239,25,11th,7,"Mathematics, Physics, Computer Science, Geography, Psychology, History, Biology",8.8,Evening,Score 90%+,Excellent,96,62,87,60,30,4,Library,False,57
+240,15,10th,4,"Physics, Biology, Psychology, Economics",4.2,Afternoon,Pass exams,Average,69,80,53,60,45,6,School,True,81
+241,15,9th,3,"Economics, Mathematics, Geography",4.6,Evening,Master concepts,Below Average,55,67,98,60,50,5,School,True,64
+242,21,9th,5,"Computer Science, Economics, Physics, History, Mathematics",3.5,Morning,Master concepts,Average,56,89,50,45,45,6,Home,False,66
+243,23,11th,7,"History, Psychology, Geography, Economics, English, Computer Science, Chemistry",7.7,Night,University entrance,Good,94,62,94,90,60,7,Cafe,False,67
+244,25,College,3,"Computer Science, Chemistry, Physics",7.7,Morning,Score 90%+,Good,82,69,54,120,25,9,Cafe,True,62
+245,16,10th,4,"Chemistry, History, Physics, Biology",4.5,Morning,Score 90%+,Good,70,61,72,45,45,7,Home,False,60
+246,23,12th,4,"Geography, Economics, Biology, English",4.9,Night,Competitive exams,Good,56,95,78,60,50,2,Mixed,False,57
+247,23,College,6,"Economics, Psychology, English, Chemistry, Geography, Mathematics",4.6,Mixed,Master concepts,Average,65,41,96,30,60,9,Cafe,True,95
+248,25,College,7,"Chemistry, History, English, Economics, Biology, Computer Science, Geography",6.5,Mixed,Competitive exams,Average,80,41,87,90,50,6,Cafe,True,74
+249,24,12th,5,"Mathematics, Geography, Economics, Physics, Computer Science",10.0,Afternoon,Pass exams,Good,80,92,83,120,60,7,Home,True,54
+250,22,12th,7,"Psychology, Geography, History, Biology, Physics, Economics, Mathematics",4.9,Afternoon,Score 90%+,Good,60,67,82,30,50,8,Mixed,False,72
+251,18,12th,3,"English, Chemistry, History",9.9,Afternoon,University entrance,Good,86,52,56,30,25,3,School,True,82
+252,21,11th,7,"Geography, Chemistry, Physics, English, History, Computer Science, Mathematics",4.1,Evening,Semester preparation,Good,54,75,100,120,25,8,Cafe,True,59
+253,23,College,5,"Psychology, Computer Science, Physics, English, History",5.1,Morning,Master concepts,Good,72,59,96,90,25,4,Cafe,True,74
+254,22,12th,7,"Biology, Physics, Geography, History, Economics, English, Chemistry",7.3,Evening,Competitive exams,Excellent,97,62,90,60,45,6,Cafe,False,70
+255,18,11th,7,"Psychology, History, Physics, Computer Science, Biology, Chemistry, Economics",6.2,Night,Improve grades,Good,69,58,51,90,45,5,Home,True,73
+256,19,12th,3,"Biology, Physics, English",6.3,Afternoon,Score 90%+,Good,83,55,65,30,25,5,Mixed,True,43
+257,24,9th,5,"Biology, Economics, Geography, Physics, Mathematics",3.2,Night,Competitive exams,Below Average,56,52,80,60,45,6,Mixed,False,73
+258,21,College,5,"Biology, Computer Science, English, Geography, Physics",7.2,Evening,Semester preparation,Good,100,72,59,30,30,9,School,False,59
+259,18,11th,5,"Mathematics, Computer Science, Geography, Chemistry, Economics",6.5,Evening,Score 90%+,Good,74,73,97,45,25,4,Cafe,True,95
+260,20,9th,5,"Physics, Economics, Mathematics, Computer Science, Biology",2.2,Afternoon,Competitive exams,Poor,41,51,65,60,60,9,Cafe,True,66
+261,18,10th,6,"Chemistry, Geography, Economics, Mathematics, Psychology, Computer Science",2.4,Evening,Semester preparation,Below Average,60,99,57,90,30,9,Home,True,57
+262,24,9th,5,"Economics, Computer Science, Geography, History, English",4.4,Night,Semester preparation,Good,63,46,74,120,45,10,Mixed,True,88
+263,19,9th,3,"Biology, Physics, Chemistry",5.6,Evening,Competitive exams,Good,78,58,81,90,50,7,Home,False,57
+264,23,12th,3,"Biology, Computer Science, English",4.5,Mixed,Improve grades,Average,68,83,100,45,50,10,Cafe,False,60
+265,24,9th,7,"Chemistry, History, English, Psychology, Geography, Computer Science, Biology",2.6,Night,Score 90%+,Average,40,90,70,90,25,2,Cafe,False,66
+266,19,11th,4,"Computer Science, Psychology, Mathematics, Biology",9.8,Afternoon,Semester preparation,Excellent,86,98,99,120,50,3,School,True,89
+267,21,12th,3,"English, Chemistry, Economics",5.5,Night,Semester preparation,Good,73,56,75,45,25,5,Cafe,False,48
+268,19,10th,7,"Economics, Biology, English, Geography, Psychology, Chemistry, History",5.4,Mixed,Semester preparation,Good,71,93,65,120,30,8,School,False,90
+269,19,9th,3,"Geography, Psychology, Computer Science",5.0,Mixed,Score 90%+,Average,70,42,84,60,45,9,Library,False,46
+270,20,10th,7,"Psychology, English, Economics, Biology, Geography, Computer Science, Mathematics",5.7,Evening,University entrance,Good,70,70,61,120,50,6,Cafe,False,67
+271,17,12th,3,"Psychology, Geography, Biology",8.1,Night,Semester preparation,Good,81,54,62,45,60,10,Mixed,False,51
+272,23,10th,5,"Physics, Chemistry, Biology, Computer Science, English",2.5,Night,Pass exams,Average,40,50,74,60,45,9,Home,True,58
+273,22,9th,5,"Physics, Computer Science, Psychology, Geography, English",3.5,Afternoon,Improve grades,Below Average,57,80,97,45,50,2,Cafe,True,64
+274,17,11th,4,"English, Psychology, Chemistry, Economics",5.3,Evening,Semester preparation,Good,65,54,94,60,25,6,Home,True,92
+275,23,11th,6,"Physics, Computer Science, Geography, Economics, English, Chemistry",9.9,Mixed,Improve grades,Good,90,78,53,60,25,2,School,True,73
+276,16,11th,3,"Chemistry, Economics, Mathematics",7.7,Night,Competitive exams,Good,94,95,85,90,25,9,Cafe,False,68
+277,17,12th,7,"Mathematics, Biology, History, Psychology, Physics, Chemistry, Computer Science",4.9,Morning,Improve grades,Below Average,65,45,71,60,25,2,Cafe,True,53
+278,18,11th,7,"Biology, Psychology, History, Computer Science, English, Geography, Chemistry",6.5,Night,Competitive exams,Good,85,76,70,90,50,8,Library,True,42
+279,23,10th,6,"Chemistry, Computer Science, Geography, Biology, Psychology, English",5.6,Night,Improve grades,Good,72,76,51,30,25,6,Library,False,77
+280,17,College,7,"Biology, Psychology, History, Physics, Chemistry, Geography, Economics",8.7,Afternoon,Pass exams,Excellent,87,69,81,90,50,3,School,True,73
+281,17,11th,4,"History, Mathematics, English, Chemistry",7.2,Evening,Pass exams,Good,81,89,79,45,45,9,Home,False,64
+282,15,11th,6,"Chemistry, Mathematics, Economics, Biology, Physics, Geography",5.1,Evening,Semester preparation,Good,85,88,83,45,50,4,Cafe,True,85
+283,22,10th,7,"Mathematics, Economics, English, History, Psychology, Chemistry, Physics",3.2,Morning,Improve grades,Average,71,90,87,90,30,5,School,True,93
+284,22,9th,3,"Psychology, Economics, English",4.6,Mixed,Score 90%+,Below Average,69,52,53,120,30,10,Home,True,92
+285,15,College,7,"Geography, English, Computer Science, Mathematics, Biology, History, Economics",4.3,Evening,Improve grades,Good,55,72,80,90,25,5,Cafe,True,85
+286,18,11th,4,"Psychology, Computer Science, Economics, Physics",8.6,Afternoon,Semester preparation,Excellent,85,76,97,120,60,1,Cafe,False,41
+287,23,College,4,"Geography, Psychology, Biology, Computer Science",4.2,Afternoon,Improve grades,Good,65,67,85,60,60,7,School,True,61
+288,17,College,7,"History, Physics, Economics, Biology, Chemistry, Geography, Mathematics",7.4,Afternoon,Master concepts,Good,87,41,58,90,45,6,Cafe,False,48
+289,16,9th,4,"Chemistry, Mathematics, English, History",2.3,Morning,Improve grades,Average,57,48,85,45,25,5,Mixed,True,68
+290,15,College,3,"Geography, Economics, English",5.6,Night,Pass exams,Good,73,99,71,90,45,9,Mixed,True,50
+291,16,11th,4,"Geography, Mathematics, Biology, Psychology",6.9,Evening,Score 90%+,Good,82,95,69,45,60,2,Mixed,False,95
+292,16,12th,3,"History, Economics, Physics",7.8,Mixed,Pass exams,Excellent,82,99,100,60,30,4,Home,False,58
+293,18,College,6,"Psychology, Computer Science, Chemistry, Economics, Physics, History",8.0,Night,Semester preparation,Good,82,63,97,30,45,8,Library,True,74
+294,25,9th,7,"Psychology, English, Economics, Physics, Geography, Chemistry, Biology",3.3,Night,University entrance,Good,75,57,86,90,45,8,Mixed,False,51
+295,21,10th,4,"Computer Science, Physics, Economics, Chemistry",5.7,Night,Improve grades,Good,72,55,96,45,50,3,School,True,65
+296,23,9th,7,"Physics, Economics, English, Computer Science, Mathematics, Chemistry, Biology",5.1,Night,Pass exams,Good,83,63,51,120,25,7,Home,True,40
+297,20,12th,5,"History, Economics, Psychology, Geography, Mathematics",4.8,Afternoon,Master concepts,Average,54,70,99,45,25,2,Library,False,87
+298,18,12th,5,"Economics, Chemistry, Computer Science, Physics, Geography",8.5,Evening,Score 90%+,Good,95,47,81,120,25,9,Home,True,42
+299,17,College,3,"Computer Science, Geography, Psychology",9.0,Night,Semester preparation,Good,100,42,95,90,50,7,School,True,89
+300,21,College,7,"Mathematics, English, Biology, Geography, Economics, Chemistry, Psychology",4.5,Mixed,University entrance,Average,68,55,56,90,25,1,Library,False,62
+301,21,12th,4,"Chemistry, Geography, History, Computer Science",9.7,Night,Pass exams,Good,94,50,88,45,30,1,Home,False,83
+302,24,12th,7,"Computer Science, Physics, Geography, Biology, Psychology, Mathematics, Economics",7.2,Night,Pass exams,Excellent,83,42,61,45,45,7,Cafe,False,65
+303,25,10th,7,"English, Geography, Economics, History, Psychology, Computer Science, Biology",3.5,Afternoon,Score 90%+,Good,67,81,67,60,60,6,Library,False,50
+304,16,9th,3,"History, Mathematics, Chemistry",4.7,Night,Improve grades,Below Average,73,44,98,120,45,9,Library,True,73
+305,17,10th,4,"Geography, Biology, History, Mathematics",4.2,Evening,Score 90%+,Average,59,86,98,90,50,9,Library,False,67
+306,23,College,7,"Physics, Computer Science, Geography, Biology, Economics, Chemistry, English",5.2,Afternoon,Master concepts,Good,81,52,87,60,25,6,Mixed,False,71
+307,21,11th,3,"English, Physics, Mathematics",5.6,Evening,University entrance,Good,68,47,84,60,60,6,Mixed,False,46
+308,22,12th,5,"Chemistry, Geography, History, Computer Science, Psychology",4.1,Morning,Competitive exams,Good,53,52,92,120,25,6,School,True,73
+309,22,9th,5,"History, Geography, Psychology, Chemistry, Biology",2.9,Evening,Pass exams,Average,45,42,89,45,30,8,Cafe,True,49
+310,17,11th,5,"Computer Science, History, Biology, Economics, English",5.7,Evening,Pass exams,Good,75,77,99,45,45,3,Home,False,69
+311,25,12th,3,"Computer Science, Economics, English",6.2,Morning,Master concepts,Average,67,95,68,30,60,8,Home,True,40
+312,24,12th,6,"Economics, Psychology, Chemistry, History, Biology, Mathematics",7.5,Afternoon,Master concepts,Excellent,96,65,79,45,45,10,School,False,68
+313,24,10th,4,"Computer Science, History, Chemistry, Economics",3.0,Mixed,Pass exams,Good,73,63,76,45,45,1,Home,False,64
+314,24,9th,7,"Physics, Economics, Chemistry, Computer Science, History, Biology, Geography",3.8,Night,Semester preparation,Good,74,76,67,30,60,5,Mixed,False,61
+315,17,12th,6,"Mathematics, Physics, Economics, Geography, Computer Science, English",9.2,Afternoon,Competitive exams,Good,93,92,55,60,50,4,School,False,43
+316,25,9th,7,"Biology, English, History, Mathematics, Geography, Economics, Computer Science",5.9,Afternoon,Score 90%+,Average,82,100,88,45,30,8,Mixed,True,49
+317,19,9th,4,"Economics, Computer Science, Mathematics, Physics",2.1,Night,University entrance,Average,48,96,56,120,30,5,School,True,92
+318,25,11th,6,"Geography, Computer Science, English, Economics, History, Chemistry",10.0,Night,Master concepts,Good,95,63,63,120,30,8,School,True,71
+319,16,11th,4,"Chemistry, Economics, Psychology, Computer Science",7.8,Mixed,Competitive exams,Good,85,84,99,90,45,7,Home,False,62
+320,16,College,4,"Biology, Computer Science, Economics, Psychology",6.8,Mixed,Competitive exams,Good,84,41,99,60,25,9,Mixed,True,87
+321,16,9th,6,"Mathematics, Biology, Chemistry, History, Physics, Computer Science",6.0,Night,University entrance,Average,85,93,82,60,45,4,Mixed,False,89
+322,18,12th,3,"Chemistry, English, Physics",8.6,Mixed,Competitive exams,Good,81,83,88,120,60,1,Home,False,68
+323,20,10th,5,"Geography, Chemistry, Mathematics, History, Economics",3.2,Evening,Score 90%+,Good,50,95,94,30,60,3,Library,True,46
+324,16,11th,7,"Biology, Chemistry, Computer Science, Mathematics, Economics, English, Physics",5.6,Mixed,Score 90%+,Good,77,47,62,45,30,8,Mixed,True,80
+325,21,11th,6,"English, History, Economics, Computer Science, Physics, Psychology",6.5,Mixed,University entrance,Good,77,41,51,60,30,2,School,False,68
+326,15,12th,4,"Mathematics, Psychology, History, Biology",4.8,Evening,Score 90%+,Good,67,98,84,45,60,7,Mixed,True,41
+327,23,College,6,"Psychology, Computer Science, Mathematics, Chemistry, English, History",4.9,Mixed,Semester preparation,Good,75,53,50,30,25,9,Home,False,78
+328,18,11th,6,"Mathematics, Psychology, Economics, Geography, Physics, English",7.0,Mixed,University entrance,Good,85,61,97,90,25,1,Mixed,True,84
+329,19,9th,4,"Psychology, Computer Science, History, Chemistry",4.0,Night,Competitive exams,Good,67,88,97,120,30,8,Mixed,False,65
+330,20,10th,6,"Economics, Biology, Mathematics, Physics, Chemistry, Geography",5.8,Mixed,Semester preparation,Good,76,94,66,120,50,10,School,False,79
+331,15,9th,6,"Economics, English, Chemistry, Physics, Psychology, Geography",3.0,Evening,University entrance,Average,67,89,80,60,25,2,School,True,76
+332,24,10th,5,"Psychology, History, Economics, Physics, Chemistry",2.7,Afternoon,Master concepts,Poor,41,85,98,45,50,7,Mixed,False,76
+333,15,11th,5,"Economics, English, Biology, Computer Science, Geography",9.1,Morning,Semester preparation,Good,97,41,90,30,45,3,Mixed,True,56
+334,19,9th,6,"Physics, Mathematics, Biology, History, Economics, Psychology",2.8,Morning,Semester preparation,Poor,46,87,57,90,25,2,Home,True,83
+335,16,10th,4,"Biology, Mathematics, Chemistry, History",2.5,Mixed,Improve grades,Average,52,45,97,30,60,7,Library,False,91
+336,18,9th,7,"Geography, Computer Science, Chemistry, History, Physics, Economics, Psychology",4.4,Afternoon,Competitive exams,Good,56,77,97,90,30,7,Cafe,True,63
+337,23,10th,4,"Geography, English, Psychology, Economics",2.3,Night,University entrance,Below Average,40,53,73,30,50,9,Cafe,True,53
+338,23,9th,6,"Mathematics, Chemistry, History, Geography, Economics, English",2.7,Night,Master concepts,Poor,60,51,81,120,25,8,Library,False,41
+339,21,College,4,"Physics, History, Mathematics, English",4.1,Night,University entrance,Below Average,50,41,53,45,50,4,School,True,54
+340,22,College,6,"Chemistry, History, English, Physics, Computer Science, Psychology",7.0,Morning,University entrance,Good,90,91,62,30,50,6,School,True,54
+341,24,9th,3,"Physics, Mathematics, History",3.5,Mixed,Competitive exams,Below Average,56,98,59,60,60,2,Library,False,56
+342,25,10th,5,"Physics, Economics, Chemistry, History, Biology",3.4,Evening,University entrance,Good,70,62,66,45,60,6,Mixed,True,86
+343,24,10th,6,"History, Economics, Biology, Physics, English, Computer Science",5.8,Afternoon,University entrance,Good,71,76,58,30,60,9,Mixed,True,83
+344,17,10th,4,"English, Economics, History, Geography",2.3,Afternoon,Semester preparation,Below Average,58,95,76,30,25,8,School,True,59
+345,19,College,6,"Geography, Mathematics, Computer Science, Chemistry, Biology, Economics",9.1,Night,University entrance,Excellent,89,95,85,45,50,6,Library,True,93
+346,18,9th,7,"Geography, English, Mathematics, Computer Science, Psychology, Biology, Chemistry",5.6,Night,Improve grades,Good,78,95,81,90,50,8,Mixed,True,86
+347,17,11th,7,"Psychology, Physics, Economics, History, Computer Science, English, Biology",6.3,Night,Competitive exams,Good,67,59,73,90,45,1,Mixed,True,41
+348,25,9th,5,"Chemistry, History, Psychology, Biology, Mathematics",2.5,Night,Semester preparation,Poor,44,64,94,60,30,8,Cafe,True,80
+349,15,11th,3,"Psychology, Mathematics, History",4.3,Night,Pass exams,Good,57,88,58,30,60,4,Mixed,True,93
+350,16,12th,5,"History, Computer Science, Chemistry, Mathematics, Biology",5.7,Morning,Competitive exams,Average,83,78,87,120,45,9,Home,False,46
+351,20,9th,7,"Biology, Economics, Psychology, Mathematics, English, Physics, Computer Science",2.8,Evening,Semester preparation,Poor,44,69,93,90,50,6,Mixed,False,88
+352,21,12th,7,"Geography, Biology, Computer Science, Economics, History, Chemistry, Mathematics",6.9,Morning,Competitive exams,Average,79,100,90,30,50,9,Library,True,50
+353,25,10th,3,"Economics, Biology, Mathematics",5.9,Afternoon,Improve grades,Average,67,91,54,45,45,4,Mixed,True,48
+354,16,10th,3,"Geography, Chemistry, Economics",2.7,Evening,Competitive exams,Below Average,54,68,77,60,60,7,Cafe,False,71
+355,15,9th,3,"Computer Science, Chemistry, Economics",5.3,Night,Pass exams,Average,83,76,82,90,50,7,Library,True,70
+356,24,9th,5,"History, Mathematics, Psychology, Chemistry, English",5.9,Afternoon,Semester preparation,Average,80,100,86,30,45,7,Mixed,False,89
+357,23,9th,3,"English, Psychology, Economics",2.3,Evening,Competitive exams,Average,44,70,60,60,25,9,Mixed,True,73
+358,25,12th,7,"Physics, Economics, Mathematics, Biology, Computer Science, English, History",9.3,Morning,Pass exams,Good,81,85,75,30,50,1,Cafe,False,90
+359,18,12th,7,"Computer Science, Psychology, History, Economics, Geography, English, Physics",7.7,Night,Master concepts,Good,80,73,84,45,25,9,Home,False,77
+360,19,12th,6,"Physics, Geography, Computer Science, Mathematics, Biology, English",8.9,Morning,Competitive exams,Excellent,90,82,93,90,50,9,Library,True,90
+361,25,11th,5,"English, Physics, Computer Science, Biology, Economics",5.2,Afternoon,Semester preparation,Good,66,94,100,60,30,2,Mixed,False,81
+362,22,9th,3,"Chemistry, History, Economics",4.7,Morning,Score 90%+,Good,73,93,61,30,45,2,Home,False,50
+363,19,12th,6,"Physics, History, Geography, Chemistry, Psychology, English",9.1,Night,University entrance,Good,80,50,52,90,45,9,School,False,78
+364,15,12th,4,"Physics, Psychology, Geography, Biology",5.3,Night,Score 90%+,Good,77,99,70,90,60,10,Cafe,False,65
+365,20,12th,3,"Mathematics, English, Biology",4.1,Morning,Competitive exams,Good,68,80,87,60,45,4,School,True,78
+366,16,10th,3,"Economics, Biology, English",5.2,Mixed,Semester preparation,Good,65,75,79,30,60,7,Library,True,51
+367,15,10th,6,"Mathematics, Economics, History, Chemistry, Psychology, Physics",6.0,Night,Score 90%+,Good,82,40,100,45,60,3,School,False,83
+368,15,10th,6,"Geography, History, Economics, Biology, Mathematics, Chemistry",5.4,Morning,Competitive exams,Average,68,49,74,30,50,10,School,False,75
+369,21,12th,5,"Chemistry, Psychology, English, History, Geography",6.8,Night,Competitive exams,Good,72,60,77,30,30,10,School,True,80
+370,25,College,7,"Economics, Chemistry, English, Computer Science, Physics, Biology, Psychology",6.8,Mixed,Improve grades,Good,69,52,53,60,50,8,School,False,94
+371,15,10th,5,"Computer Science, Physics, Psychology, Biology, Geography",2.2,Morning,Master concepts,Poor,55,82,62,120,30,4,Home,True,87
+372,18,10th,5,"Mathematics, Biology, Chemistry, Computer Science, Physics",5.2,Afternoon,University entrance,Good,69,100,55,60,30,3,Mixed,True,86
+373,22,9th,6,"Economics, English, Geography, Mathematics, Chemistry, Psychology",3.4,Night,Pass exams,Average,67,81,51,45,25,2,School,True,86
+374,22,12th,3,"Mathematics, Physics, Geography",5.1,Night,Pass exams,Average,69,92,84,30,60,4,Library,True,45
+375,20,12th,5,"Mathematics, Computer Science, English, Biology, Psychology",6.5,Afternoon,Competitive exams,Good,72,41,78,30,50,4,School,False,50
+376,19,12th,3,"Physics, Mathematics, Biology",7.0,Morning,Improve grades,Excellent,89,59,72,45,60,8,Home,False,89
+377,22,10th,7,"Computer Science, Physics, Economics, English, Biology, History, Geography",4.6,Afternoon,Score 90%+,Good,66,56,72,45,45,3,Cafe,False,80
+378,22,9th,6,"Mathematics, History, Chemistry, Physics, English, Economics",2.2,Afternoon,Score 90%+,Below Average,44,69,74,45,25,8,Mixed,True,84
+379,23,12th,6,"Economics, English, Mathematics, Psychology, Physics, Chemistry",9.4,Night,Master concepts,Good,81,71,61,45,60,8,Mixed,True,63
+380,16,College,7,"Psychology, Physics, Economics, English, Computer Science, Biology, Mathematics",5.8,Night,University entrance,Good,79,41,65,45,45,8,Library,False,92
+381,19,12th,6,"Chemistry, Geography, Computer Science, Physics, Biology, Mathematics",4.8,Afternoon,Competitive exams,Good,62,42,52,90,30,8,Mixed,True,40
+382,24,College,6,"Physics, Psychology, Mathematics, Economics, Computer Science, History",7.5,Mixed,Score 90%+,Good,95,77,80,90,60,2,School,False,89
+383,16,12th,3,"Computer Science, Geography, Mathematics",9.0,Evening,Score 90%+,Excellent,80,62,60,60,50,10,School,True,40
+384,25,9th,4,"English, Psychology, Economics, History",3.6,Evening,University entrance,Good,51,67,77,90,30,10,Mixed,False,78
+385,23,College,6,"English, Physics, Biology, Chemistry, History, Psychology",6.0,Afternoon,Improve grades,Good,80,96,92,90,45,10,Library,True,83
+386,19,College,7,"Physics, Psychology, History, Chemistry, Mathematics, Economics, Computer Science",5.9,Night,Pass exams,Average,78,86,57,30,30,6,Mixed,False,80
+387,25,11th,4,"Psychology, Mathematics, Biology, Computer Science",7.2,Night,Improve grades,Excellent,83,73,86,45,45,10,Home,True,77
+388,22,College,6,"Chemistry, Economics, Geography, Physics, Mathematics, English",6.3,Afternoon,Master concepts,Good,67,67,77,120,25,8,Mixed,True,86
+389,16,12th,7,"History, Physics, Computer Science, English, Geography, Psychology, Mathematics",8.1,Night,Score 90%+,Good,97,59,99,90,30,9,School,True,82
+390,23,9th,7,"Physics, Economics, Mathematics, Geography, Biology, Computer Science, English",3.2,Mixed,Pass exams,Below Average,62,57,55,60,45,6,Library,False,67
+391,21,12th,4,"Economics, Computer Science, Physics, English",5.9,Mixed,Semester preparation,Average,69,88,97,120,50,9,Cafe,True,46
+392,22,11th,5,"Chemistry, English, History, Economics, Mathematics",7.0,Night,Improve grades,Good,93,72,68,60,30,9,Library,False,42
+393,25,9th,7,"Computer Science, Physics, Psychology, Chemistry, Geography, English, Mathematics",4.9,Morning,Semester preparation,Average,59,96,87,120,50,10,School,False,89
+394,19,College,3,"History, Biology, Computer Science",5.3,Mixed,Master concepts,Average,71,77,72,30,60,6,Library,True,55
+395,16,11th,7,"Mathematics, Biology, Chemistry, Computer Science, Geography, Economics, English",6.7,Mixed,Competitive exams,Average,83,41,73,45,60,5,Library,False,77
+396,25,12th,4,"Economics, Chemistry, Geography, History",9.5,Night,Competitive exams,Excellent,80,53,89,30,25,3,Cafe,False,66
+397,22,10th,6,"English, Physics, Mathematics, Chemistry, Economics, Psychology",3.4,Evening,Score 90%+,Average,63,100,97,90,30,4,Mixed,True,61
+398,24,9th,7,"Physics, Psychology, Computer Science, Chemistry, Biology, History, Mathematics",4.8,Night,Pass exams,Below Average,50,73,63,30,50,9,Cafe,False,82
+399,21,12th,5,"Physics, Computer Science, Geography, English, Economics",6.0,Afternoon,University entrance,Good,65,96,70,90,60,4,School,False,67
+400,17,10th,5,"Physics, Psychology, Computer Science, Biology, Chemistry",5.7,Mixed,University entrance,Average,81,63,82,45,25,4,Home,False,75
+401,19,12th,5,"Computer Science, Physics, Psychology, Geography, Mathematics",4.9,Night,Improve grades,Average,71,94,78,120,25,7,School,False,85
+402,23,9th,7,"Chemistry, Physics, Psychology, English, Computer Science, Mathematics, Biology",5.6,Night,Improve grades,Good,70,91,78,60,30,10,Home,False,85
+403,23,12th,3,"Mathematics, Computer Science, Physics",7.4,Afternoon,Score 90%+,Excellent,86,75,94,45,45,7,Cafe,False,67
+404,20,10th,3,"Physics, English, Chemistry",2.9,Morning,Competitive exams,Average,60,90,89,90,30,9,School,False,80
+405,20,10th,4,"Computer Science, Biology, Economics, Geography",3.2,Afternoon,Master concepts,Below Average,64,100,60,60,60,4,School,True,63
+406,16,12th,7,"Biology, Physics, Chemistry, Economics, English, Computer Science, History",5.5,Evening,University entrance,Good,85,99,53,30,50,7,Library,True,87
+407,22,11th,4,"Psychology, Mathematics, English, Chemistry",9.9,Night,Competitive exams,Good,100,92,95,30,25,6,Mixed,True,55
+408,17,10th,3,"Geography, Mathematics, History",3.9,Night,University entrance,Good,67,82,68,30,50,9,Cafe,False,65
+409,22,College,4,"Physics, History, Computer Science, Chemistry",8.7,Evening,Improve grades,Good,97,43,73,90,50,6,Mixed,False,89
+410,18,College,6,"Economics, Physics, Geography, Chemistry, Psychology, History",6.5,Mixed,Improve grades,Average,68,96,55,120,45,9,Library,False,85
+411,21,12th,7,"Biology, English, History, Mathematics, Computer Science, Physics, Economics",4.4,Evening,Semester preparation,Good,63,83,71,30,25,8,School,True,63
+412,19,9th,3,"History, Geography, Biology",3.9,Evening,Improve grades,Below Average,74,76,70,90,45,7,Cafe,False,65
+413,20,12th,4,"Psychology, Computer Science, Physics, Mathematics",9.3,Mixed,University entrance,Excellent,81,57,67,90,60,5,Cafe,False,55
+414,17,11th,4,"English, History, Chemistry, Geography",8.6,Mixed,Pass exams,Excellent,84,41,72,60,60,9,Home,False,50
+415,19,9th,6,"Computer Science, Mathematics, Psychology, Biology, Economics, Physics",5.5,Night,Master concepts,Average,76,93,75,30,45,6,Library,True,48
+416,16,10th,4,"History, Biology, Chemistry, English",5.2,Morning,University entrance,Good,83,50,51,60,45,8,School,True,88
+417,16,10th,7,"Geography, Chemistry, Physics, Mathematics, Psychology, Economics, English",5.7,Night,Score 90%+,Average,71,98,86,120,45,8,Mixed,True,66
+418,20,9th,5,"English, Chemistry, Computer Science, Mathematics, Geography",4.4,Night,University entrance,Good,52,57,56,45,45,4,Mixed,False,78
+419,18,College,6,"Mathematics, Chemistry, Psychology, Computer Science, Biology, Economics",5.2,Afternoon,Semester preparation,Good,81,48,82,45,50,6,Cafe,True,65
+420,19,10th,4,"Chemistry, Geography, Mathematics, English",5.3,Night,Improve grades,Good,77,61,85,120,25,9,School,True,95
+421,24,12th,6,"Physics, Mathematics, Chemistry, Economics, Psychology, Biology",9.1,Morning,Pass exams,Excellent,99,43,90,45,30,5,School,True,60
+422,20,12th,7,"Mathematics, Physics, Geography, Chemistry, Psychology, Biology, Economics",8.4,Mixed,Improve grades,Excellent,83,85,55,30,45,6,School,True,50
+423,23,9th,3,"Psychology, English, Computer Science",5.2,Night,Competitive exams,Good,73,62,72,30,50,5,School,True,73
+424,22,College,3,"Biology, Economics, English",7.9,Evening,Improve grades,Good,96,72,75,60,60,2,Library,True,77
+425,15,11th,3,"Psychology, Computer Science, Mathematics",4.3,Evening,Semester preparation,Good,71,58,53,90,45,5,Home,True,70
+426,24,9th,3,"Geography, History, Chemistry",2.1,Evening,University entrance,Poor,53,55,64,45,30,10,School,True,63
+427,15,11th,6,"Mathematics, Chemistry, Geography, Economics, English, Biology",4.5,Mixed,Semester preparation,Average,57,65,80,60,45,3,Library,True,72
+428,24,9th,4,"Biology, Physics, Geography, Computer Science",2.8,Night,Master concepts,Poor,55,42,85,60,60,1,Mixed,True,59
+429,22,College,7,"Physics, History, English, Geography, Computer Science, Psychology, Economics",8.6,Night,Semester preparation,Excellent,96,88,94,120,60,2,Home,True,93
+430,19,12th,4,"Psychology, Chemistry, Economics, History",7.9,Night,Competitive exams,Good,97,95,87,60,25,7,Mixed,False,53
+431,19,12th,7,"Geography, Physics, Psychology, Computer Science, Biology, Chemistry, History",7.8,Mixed,Master concepts,Good,98,61,72,45,25,4,School,False,86
+432,18,9th,4,"English, Economics, Physics, Mathematics",2.8,Evening,Score 90%+,Below Average,55,98,79,120,45,8,School,True,66
+433,25,12th,6,"Physics, Economics, Mathematics, Psychology, Chemistry, Computer Science",5.8,Mixed,University entrance,Good,81,41,62,45,45,2,Cafe,False,62
+434,17,10th,6,"Computer Science, Physics, History, Psychology, Mathematics, Biology",2.0,Afternoon,Score 90%+,Below Average,59,69,52,90,25,6,Library,True,43
+435,21,10th,4,"History, Chemistry, Biology, English",5.0,Afternoon,Semester preparation,Good,73,51,68,60,60,7,Cafe,False,59
+436,23,12th,7,"Psychology, Chemistry, Physics, Computer Science, Biology, Mathematics, English",4.8,Mixed,Semester preparation,Average,50,70,67,30,25,2,Home,True,46
+437,23,12th,3,"Geography, Mathematics, Chemistry",7.4,Morning,Score 90%+,Good,97,96,92,60,60,6,Mixed,True,72
+438,15,12th,7,"History, Mathematics, Economics, Physics, Chemistry, Psychology, English",7.1,Mixed,University entrance,Good,83,75,69,120,50,10,School,False,66
+439,15,11th,4,"Economics, Geography, Computer Science, Physics",8.1,Evening,Master concepts,Good,86,100,64,90,25,6,Library,True,83
+440,20,9th,6,"Computer Science, Economics, Chemistry, Physics, Psychology, Geography",2.4,Mixed,Semester preparation,Poor,50,98,89,120,25,5,School,True,45
+441,22,College,7,"English, Physics, History, Biology, Psychology, Computer Science, Geography",5.2,Afternoon,Competitive exams,Average,75,92,79,45,25,6,School,True,82
+442,25,College,5,"Geography, Computer Science, Chemistry, Biology, Physics",6.9,Night,Score 90%+,Average,72,84,75,60,45,9,Home,False,59
+443,24,12th,7,"Chemistry, Mathematics, Computer Science, Geography, English, Physics, History",7.8,Morning,Improve grades,Good,95,76,70,120,60,4,Cafe,False,50
+444,20,9th,3,"Psychology, Biology, History",6.0,Night,Pass exams,Good,65,75,77,120,30,6,School,True,88
+445,21,9th,5,"English, Computer Science, Geography, Biology, Physics",3.3,Mixed,Master concepts,Good,71,69,63,90,50,6,School,False,92
+446,16,10th,5,"Computer Science, Psychology, Economics, Biology, English",2.2,Mixed,Improve grades,Poor,56,41,74,90,45,5,Mixed,True,51
+447,19,9th,5,"Biology, Physics, Psychology, History, Chemistry",5.2,Night,Pass exams,Good,79,88,88,120,45,8,Cafe,True,70
+448,15,College,4,"Geography, History, English, Mathematics",5.0,Afternoon,Improve grades,Good,72,60,75,45,45,7,Cafe,False,48
+449,15,10th,3,"Chemistry, Physics, Economics",4.7,Mixed,Score 90%+,Below Average,69,62,51,30,50,3,Library,False,58
+450,15,College,6,"Psychology, Mathematics, Chemistry, History, Biology, Physics",5.9,Afternoon,Semester preparation,Average,75,87,83,30,60,9,Mixed,True,67
+451,23,12th,3,"Psychology, Chemistry, Mathematics",9.9,Afternoon,Improve grades,Good,98,85,58,45,60,4,Cafe,False,94
+452,16,12th,7,"Psychology, Economics, Chemistry, Physics, Mathematics, Biology, English",9.4,Mixed,Score 90%+,Excellent,97,86,87,90,30,7,Library,False,91
+453,22,College,7,"Psychology, Mathematics, Physics, English, Chemistry, Computer Science, Economics",9.5,Mixed,Master concepts,Good,84,61,88,30,60,9,Home,True,91
+454,16,College,5,"Mathematics, Psychology, Biology, History, Computer Science",8.5,Mixed,Score 90%+,Excellent,95,86,91,90,45,10,School,True,62
+455,19,11th,5,"Physics, Psychology, Chemistry, Computer Science, Geography",7.8,Mixed,Competitive exams,Good,95,95,76,90,50,10,School,True,68
+456,18,12th,4,"Computer Science, Psychology, Geography, History",8.5,Evening,Improve grades,Good,82,56,61,120,30,5,Mixed,True,58
+457,25,10th,4,"Geography, Physics, History, Psychology",5.5,Evening,Improve grades,Good,80,81,100,90,50,8,School,False,58
+458,15,11th,6,"Physics, Psychology, English, Computer Science, History, Chemistry",8.3,Night,Score 90%+,Excellent,90,55,80,45,60,9,Cafe,False,55
+459,20,12th,7,"Biology, Mathematics, English, Physics, Computer Science, Psychology, Chemistry",9.0,Mixed,Master concepts,Good,83,59,61,45,25,5,Library,False,71
+460,23,College,7,"Physics, English, History, Psychology, Economics, Mathematics, Biology",7.5,Afternoon,Semester preparation,Excellent,99,43,73,45,50,7,Library,False,87
+461,19,10th,3,"Physics, Geography, Mathematics",4.5,Night,Pass exams,Average,73,52,65,90,30,10,Cafe,True,62
+462,25,11th,3,"Psychology, Physics, Mathematics",4.1,Night,Improve grades,Average,68,59,79,45,25,9,School,False,49
+463,23,11th,3,"Physics, History, Geography",6.2,Night,Competitive exams,Average,73,83,51,45,45,9,School,True,68
+464,21,12th,3,"Computer Science, Mathematics, English",5.9,Afternoon,Master concepts,Good,74,61,71,30,30,9,Cafe,True,72
+465,25,9th,7,"History, Economics, Geography, Biology, Computer Science, English, Mathematics",3.2,Evening,Improve grades,Good,75,84,79,60,60,2,Home,True,53
+466,25,10th,3,"Biology, History, Chemistry",5.1,Mixed,Competitive exams,Good,78,78,58,30,25,9,Library,True,86
+467,20,College,7,"Physics, Chemistry, Psychology, Mathematics, English, Biology, Economics",4.1,Mixed,Competitive exams,Average,57,59,89,45,60,3,School,False,75
+468,18,11th,4,"Economics, English, Chemistry, Physics",6.5,Afternoon,Improve grades,Good,84,76,100,90,50,2,School,True,55
+469,17,12th,3,"Economics, English, History",8.5,Mixed,Pass exams,Excellent,86,74,73,30,45,10,School,True,79
+470,16,9th,6,"Chemistry, History, Mathematics, English, Economics, Geography",3.7,Evening,Competitive exams,Good,73,68,52,120,25,8,Library,False,61
+471,22,11th,7,"Geography, History, Economics, Computer Science, English, Psychology, Chemistry",8.1,Mixed,Semester preparation,Excellent,91,97,72,120,30,4,School,True,53
+472,19,12th,4,"Computer Science, Geography, Biology, Economics",6.7,Night,Master concepts,Average,77,53,86,45,50,6,Mixed,True,89
+473,21,College,6,"Geography, Computer Science, Economics, History, Mathematics, English",4.3,Evening,Competitive exams,Good,68,87,52,60,45,7,Home,True,56
+474,16,12th,7,"Mathematics, History, Physics, English, Biology, Computer Science, Chemistry",6.8,Evening,Improve grades,Good,83,52,95,90,30,5,Mixed,True,82
+475,15,College,5,"Geography, Mathematics, Chemistry, Computer Science, Psychology",4.1,Mixed,Competitive exams,Average,71,78,71,120,30,5,Library,False,91
+476,22,College,7,"Chemistry, Mathematics, Physics, Geography, Biology, Economics, History",9.1,Afternoon,Pass exams,Good,100,75,61,45,60,8,Mixed,False,79
+477,15,11th,5,"Economics, Psychology, Biology, English, Geography",7.8,Mixed,University entrance,Good,86,44,68,120,30,3,Mixed,True,62
+478,17,11th,6,"Mathematics, History, Psychology, English, Economics, Chemistry",8.8,Evening,Improve grades,Excellent,99,59,79,120,60,1,Mixed,False,71
+479,21,10th,3,"History, Economics, Chemistry",5.0,Morning,Master concepts,Good,84,73,65,60,25,10,Library,False,53
+480,22,10th,7,"Psychology, Biology, Mathematics, Physics, English, Computer Science, Chemistry",6.0,Night,Master concepts,Good,71,80,87,30,50,4,Mixed,True,52
+481,20,10th,4,"Geography, History, Biology, Chemistry",5.3,Afternoon,Master concepts,Average,72,63,89,90,60,10,Home,True,90
+482,25,12th,6,"English, Mathematics, Chemistry, Physics, Geography, Economics",9.8,Mixed,University entrance,Good,81,40,88,120,30,8,Mixed,False,57
+483,17,College,5,"Mathematics, English, Biology, Geography, Computer Science",4.5,Afternoon,Competitive exams,Average,73,86,68,90,45,6,Home,False,85
+484,15,11th,7,"Mathematics, Biology, Computer Science, English, Chemistry, Psychology, Geography",7.4,Morning,Pass exams,Excellent,83,97,84,120,45,6,Home,True,92
+485,21,12th,3,"Geography, Biology, History",5.4,Afternoon,Improve grades,Average,83,57,65,120,50,9,Home,True,66
+486,23,10th,7,"History, Economics, Computer Science, Biology, Physics, Chemistry, English",4.8,Morning,Score 90%+,Below Average,56,62,76,45,45,10,Home,False,82
+487,25,10th,4,"Physics, Psychology, Mathematics, Chemistry",4.1,Mixed,University entrance,Below Average,64,45,100,90,60,7,Mixed,True,57
+488,16,11th,5,"Psychology, Economics, Physics, History, Chemistry",9.3,Mixed,Master concepts,Good,99,80,69,45,30,8,Home,True,63
+489,21,11th,5,"Chemistry, Mathematics, Economics, Geography, Biology",8.1,Afternoon,University entrance,Excellent,92,78,92,45,30,2,Cafe,False,40
+490,21,12th,5,"Geography, Mathematics, Computer Science, Physics, Psychology",6.7,Evening,University entrance,Good,78,72,99,45,60,7,Cafe,True,51
+491,20,10th,3,"Geography, Physics, Mathematics",3.9,Evening,Improve grades,Below Average,62,76,99,30,25,10,Mixed,False,64
+492,25,11th,5,"Psychology, Physics, Biology, History, Geography",6.0,Afternoon,Master concepts,Average,82,65,68,120,30,3,Cafe,True,69
+493,20,College,3,"Computer Science, History, Chemistry",9.8,Afternoon,Competitive exams,Good,85,55,80,60,25,9,Home,False,44
+494,15,10th,7,"History, Psychology, Geography, Economics, Physics, Mathematics, Computer Science",4.1,Night,University entrance,Average,54,53,62,60,45,3,School,True,60
+495,19,12th,7,"Biology, Mathematics, Economics, English, Chemistry, Geography, Physics",8.6,Morning,Semester preparation,Good,90,90,83,45,50,7,Mixed,False,77
+496,15,12th,5,"English, Computer Science, Psychology, Mathematics, Biology",7.7,Morning,Master concepts,Good,92,79,62,90,30,1,School,True,56
+497,16,11th,4,"Geography, Biology, History, English",8.9,Evening,Semester preparation,Good,80,70,61,120,30,9,Library,True,75
+498,22,College,3,"English, Economics, Biology",5.5,Mixed,Master concepts,Good,72,43,77,30,45,6,Cafe,False,72
+499,17,College,5,"Physics, Geography, History, Computer Science, Economics",5.9,Morning,Score 90%+,Good,72,76,86,45,45,9,School,True,74
+500,20,College,5,"Economics, English, Psychology, Chemistry, Computer Science",8.2,Mixed,Score 90%+,Excellent,97,54,65,45,25,7,Library,False,49
+501,20,10th,7,"Biology, English, Economics, Chemistry, Physics, Mathematics, Geography",5.0,Afternoon,University entrance,Average,79,90,85,120,45,1,Cafe,True,73
+502,15,12th,5,"English, Economics, Geography, Computer Science, Chemistry",6.9,Evening,University entrance,Average,72,59,70,30,30,5,School,False,82
+503,24,11th,7,"Computer Science, History, Geography, Mathematics, Physics, Chemistry, Psychology",4.8,Afternoon,University entrance,Average,70,58,52,120,50,2,Home,True,70
+504,19,9th,5,"Biology, Physics, Psychology, Computer Science, Geography",4.9,Mixed,Pass exams,Below Average,69,94,75,60,50,10,Home,True,54
+505,18,9th,6,"Economics, Computer Science, Mathematics, History, Geography, Psychology",2.4,Evening,University entrance,Average,42,44,68,60,50,7,Cafe,True,90
+506,16,10th,6,"Mathematics, Psychology, Chemistry, Computer Science, Economics, Geography",5.0,Night,Competitive exams,Good,76,82,73,30,50,5,School,True,89
+507,15,9th,6,"English, Geography, Psychology, Chemistry, Mathematics, Computer Science",2.4,Morning,Master concepts,Below Average,43,56,83,120,45,2,Mixed,False,88
+508,16,11th,3,"Geography, English, Mathematics",8.0,Mixed,University entrance,Good,94,52,94,30,30,4,School,False,79
+509,20,9th,5,"Physics, Mathematics, Psychology, Biology, Chemistry",3.4,Mixed,Score 90%+,Below Average,75,75,53,45,25,2,Mixed,False,45
+510,16,12th,3,"Psychology, Economics, English",5.9,Morning,Pass exams,Average,69,40,95,30,50,5,School,False,93
+511,18,12th,5,"Computer Science, History, Economics, Physics, Biology",4.2,Mixed,Semester preparation,Average,60,48,50,30,60,8,School,False,48
+512,24,11th,3,"Physics, Computer Science, Biology",5.2,Afternoon,University entrance,Good,83,96,95,30,50,5,Home,False,47
+513,24,College,4,"English, History, Psychology, Biology",4.1,Afternoon,Semester preparation,Average,68,63,80,45,60,7,School,True,60
+514,22,9th,5,"Mathematics, Geography, English, History, Physics",2.8,Afternoon,Score 90%+,Below Average,45,41,51,90,50,4,School,True,95
+515,22,10th,3,"Chemistry, Mathematics, Computer Science",3.2,Evening,Pass exams,Average,67,42,94,45,60,7,Mixed,False,46
+516,24,9th,6,"Computer Science, Geography, Economics, Chemistry, History, Biology",4.4,Afternoon,Pass exams,Good,50,79,85,30,50,5,Cafe,False,89
+517,21,10th,5,"Geography, Computer Science, Physics, Mathematics, Biology",2.8,Night,Score 90%+,Below Average,57,41,77,60,30,5,School,False,93
+518,18,10th,6,"Computer Science, Biology, Physics, History, Geography, English",2.7,Mixed,Semester preparation,Poor,40,73,57,30,60,9,Library,False,46
+519,24,12th,5,"Chemistry, Mathematics, English, History, Psychology",8.8,Night,Score 90%+,Excellent,92,49,55,120,50,1,School,False,89
+520,25,11th,3,"Geography, Computer Science, Chemistry",5.6,Night,Improve grades,Good,73,78,87,60,60,1,Library,False,72
+521,20,12th,6,"Geography, Mathematics, Economics, Chemistry, History, Biology",6.5,Afternoon,University entrance,Average,75,100,81,90,50,7,Library,False,74
+522,24,9th,6,"Mathematics, Chemistry, Biology, History, Psychology, English",3.7,Morning,Score 90%+,Good,72,72,89,90,45,6,School,True,71
+523,25,9th,7,"Psychology, Chemistry, History, Physics, Economics, Biology, Mathematics",3.6,Night,University entrance,Below Average,67,46,50,120,30,3,Cafe,False,43
+524,24,12th,5,"Economics, Chemistry, Computer Science, Geography, Biology",6.3,Mixed,Master concepts,Good,81,40,60,30,50,4,School,False,42
+525,20,12th,5,"Physics, Mathematics, Psychology, History, Biology",5.8,Night,Score 90%+,Good,75,83,78,90,60,9,Cafe,True,68
+526,17,10th,6,"English, Computer Science, Chemistry, History, Mathematics, Biology",2.3,Afternoon,Competitive exams,Poor,59,46,77,90,50,8,Cafe,True,86
+527,16,College,5,"Physics, Geography, History, Mathematics, Computer Science",8.7,Morning,University entrance,Good,92,84,59,45,25,7,Cafe,True,95
+528,25,10th,7,"Biology, Economics, Psychology, English, Computer Science, Geography, Mathematics",5.2,Night,Score 90%+,Good,83,97,56,90,50,9,Cafe,True,74
+529,22,9th,7,"Economics, Chemistry, Computer Science, Geography, English, Psychology, History",3.5,Afternoon,Master concepts,Good,64,96,77,60,30,2,Cafe,True,76
+530,24,10th,4,"Geography, Chemistry, Biology, Physics",4.5,Morning,University entrance,Below Average,75,80,60,90,30,7,Home,True,83
+531,23,12th,4,"History, English, Computer Science, Chemistry",8.8,Evening,Score 90%+,Good,95,49,56,30,45,2,Library,True,57
+532,25,10th,5,"Computer Science, History, Psychology, Chemistry, Physics",4.4,Evening,Score 90%+,Below Average,52,59,88,120,60,9,Library,True,48
+533,18,College,3,"History, Psychology, Chemistry",9.7,Mixed,Improve grades,Good,87,42,89,120,50,7,Home,True,76
+534,15,11th,3,"Mathematics, Geography, Biology",9.5,Night,Semester preparation,Excellent,89,49,78,90,30,3,Mixed,True,63
+535,16,12th,6,"Biology, Psychology, English, Geography, History, Physics",8.5,Morning,Semester preparation,Good,80,73,79,90,50,2,Home,False,82
+536,19,11th,3,"Physics, Economics, Psychology",9.0,Morning,Semester preparation,Good,99,54,92,45,50,8,Home,True,41
+537,15,11th,5,"Computer Science, Biology, Mathematics, Chemistry, Economics",5.7,Evening,Improve grades,Good,67,66,85,90,50,8,Cafe,True,47
+538,24,College,6,"Psychology, Mathematics, English, Physics, Chemistry, Biology",6.2,Afternoon,Improve grades,Average,68,92,72,120,50,6,Cafe,False,86
+539,21,10th,5,"Psychology, Mathematics, English, Economics, Chemistry",2.5,Afternoon,Competitive exams,Poor,53,42,96,60,30,2,Home,True,65
+540,19,College,7,"Mathematics, Computer Science, English, Chemistry, Psychology, Biology, Physics",4.5,Evening,Master concepts,Below Average,55,48,76,90,30,9,Cafe,False,77
+541,17,12th,3,"Biology, Geography, Chemistry",5.2,Night,Competitive exams,Good,66,69,82,60,50,1,School,False,45
+542,18,College,6,"Physics, Biology, History, Mathematics, English, Geography",5.6,Night,Score 90%+,Good,65,45,83,45,50,9,Cafe,False,64
+543,17,12th,3,"History, Psychology, Economics",6.1,Mixed,Score 90%+,Average,68,63,61,60,25,6,Cafe,False,82
+544,16,11th,6,"Physics, Chemistry, English, Computer Science, History, Biology",9.7,Morning,Master concepts,Good,84,86,86,30,60,4,Cafe,True,71
+545,23,College,6,"English, Geography, Physics, Mathematics, Biology, Computer Science",4.8,Evening,University entrance,Below Average,62,85,69,120,50,8,Cafe,True,92
+546,19,9th,6,"Geography, Mathematics, Psychology, English, Computer Science, Chemistry",2.5,Morning,Pass exams,Average,38,42,71,120,50,8,Home,False,67
+547,25,12th,4,"Physics, History, Chemistry, Psychology",6.7,Afternoon,Semester preparation,Good,84,69,53,45,50,3,School,False,88
+548,25,9th,7,"Psychology, Biology, Chemistry, Physics, History, English, Geography",5.9,Afternoon,University entrance,Average,85,57,62,30,60,3,Library,True,41
+549,22,College,4,"Computer Science, Psychology, Mathematics, Biology",7.3,Evening,Score 90%+,Good,87,52,88,90,25,10,Cafe,True,77
+550,21,College,3,"Chemistry, Physics, Mathematics",7.4,Mixed,Pass exams,Good,98,100,61,60,50,6,School,False,78
+551,25,College,6,"History, Physics, Economics, Computer Science, Chemistry, Mathematics",7.2,Night,Pass exams,Good,86,66,81,120,50,7,Library,False,67
+552,25,11th,7,"Chemistry, Mathematics, Physics, Economics, Computer Science, Psychology, Biology",5.9,Mixed,Semester preparation,Good,67,82,50,30,50,1,Mixed,True,81
+553,19,10th,5,"Psychology, English, Mathematics, Economics, Physics",5.1,Morning,Improve grades,Average,77,94,89,60,30,6,Home,False,62
+554,24,College,6,"Mathematics, Economics, Geography, Psychology, Chemistry, Computer Science",7.3,Morning,Semester preparation,Good,80,48,68,60,60,5,Home,False,93
+555,21,10th,3,"Physics, Biology, Geography",2.6,Mixed,Score 90%+,Poor,37,77,63,120,50,7,School,True,57
+556,17,10th,6,"Mathematics, Economics, History, Chemistry, Computer Science, Psychology",2.7,Night,Pass exams,Below Average,38,92,61,90,30,6,School,False,64
+557,22,10th,3,"Economics, History, Mathematics",4.5,Morning,University entrance,Below Average,53,86,55,120,50,7,Cafe,False,59
+558,18,College,3,"English, Biology, Chemistry",7.4,Evening,Score 90%+,Good,95,55,94,45,25,9,Library,True,54
+559,22,12th,7,"Computer Science, Biology, English, Chemistry, Physics, Mathematics, Psychology",5.5,Mixed,Improve grades,Average,82,46,68,60,50,4,Mixed,False,46
+560,18,11th,4,"Physics, Economics, Mathematics, Computer Science",8.5,Evening,Master concepts,Excellent,97,93,52,90,60,7,School,True,42
+561,18,College,4,"Geography, English, Mathematics, Physics",7.0,Evening,Semester preparation,Good,86,48,73,60,45,6,Cafe,True,66
+562,17,12th,3,"English, Mathematics, Geography",7.8,Afternoon,Master concepts,Good,92,94,90,120,25,10,Mixed,True,63
+563,17,10th,3,"Geography, History, Psychology",5.1,Evening,University entrance,Good,80,40,73,90,60,6,Mixed,True,79
+564,20,11th,5,"Economics, Chemistry, English, Computer Science, Biology",4.2,Afternoon,University entrance,Below Average,57,55,96,120,60,1,Cafe,False,94
+565,15,10th,5,"Computer Science, Geography, Physics, Economics, Biology",4.0,Evening,Improve grades,Below Average,56,66,91,60,30,6,School,True,58
+566,21,12th,4,"Physics, Psychology, Chemistry, Geography",5.6,Morning,Semester preparation,Good,67,83,75,30,60,2,Mixed,False,78
+567,16,10th,7,"Physics, Biology, Mathematics, History, Computer Science, Geography, Economics",3.6,Evening,Semester preparation,Good,57,77,69,90,50,2,School,True,43
+568,20,9th,3,"Computer Science, Chemistry, Economics",5.3,Mixed,Semester preparation,Good,69,96,57,45,30,6,School,True,87
+569,15,10th,6,"Economics, History, English, Mathematics, Chemistry, Geography",3.9,Afternoon,Master concepts,Good,52,46,68,120,30,1,Home,True,83
+570,15,10th,3,"History, Biology, Chemistry",3.6,Morning,University entrance,Average,56,78,60,60,60,2,School,True,93
+571,25,12th,7,"Physics, English, History, Biology, Psychology, Geography, Chemistry",6.9,Night,Improve grades,Average,71,89,71,60,30,1,Mixed,False,79
+572,19,12th,4,"Geography, Biology, Computer Science, Economics",7.2,Morning,Semester preparation,Good,89,79,93,120,25,5,Mixed,False,73
+573,25,10th,4,"Psychology, Economics, English, Mathematics",5.2,Morning,Semester preparation,Good,77,93,97,45,30,3,Library,False,45
+574,18,12th,5,"Chemistry, Psychology, Economics, English, Geography",8.6,Morning,University entrance,Excellent,93,76,53,90,60,7,Cafe,False,67
+575,15,10th,6,"Computer Science, Mathematics, English, Chemistry, Physics, Geography",4.8,Morning,Competitive exams,Average,71,42,76,45,45,8,Library,False,59
+576,22,11th,4,"English, Chemistry, Mathematics, Physics",7.8,Morning,Master concepts,Good,98,79,59,30,25,1,Cafe,False,88
+577,20,12th,5,"Biology, English, Economics, Chemistry, Geography",5.5,Mixed,Score 90%+,Good,67,62,81,120,45,5,Cafe,True,76
+578,23,11th,3,"History, Physics, Economics",4.8,Afternoon,Master concepts,Below Average,71,68,85,60,60,10,Home,True,85
+579,21,10th,4,"Chemistry, History, Mathematics, Psychology",4.2,Afternoon,Master concepts,Average,54,47,75,90,45,5,Cafe,True,60
+580,22,College,6,"Geography, Biology, English, Physics, Psychology, Mathematics",8.3,Night,Semester preparation,Good,95,78,93,30,30,9,Library,False,57
+581,22,College,4,"Economics, Chemistry, Computer Science, History",9.9,Night,Competitive exams,Excellent,97,75,100,45,25,7,School,True,60
+582,16,College,4,"Psychology, Geography, Physics, English",7.5,Night,Master concepts,Good,99,63,64,60,30,7,School,True,88
+583,16,10th,6,"Chemistry, Mathematics, Economics, Psychology, Geography, English",4.3,Afternoon,Semester preparation,Good,69,92,53,30,25,4,School,True,54
+584,18,9th,5,"Computer Science, Mathematics, Chemistry, History, Physics",3.8,Mixed,Semester preparation,Average,71,68,89,90,45,4,School,False,78
+585,19,12th,3,"Physics, Geography, History",5.9,Evening,Master concepts,Good,79,79,77,45,30,3,Home,False,58
+586,19,College,6,"Mathematics, Economics, History, Chemistry, English, Computer Science",9.5,Morning,Semester preparation,Good,99,95,83,120,45,7,Library,True,69
+587,19,9th,7,"Mathematics, Physics, Biology, Computer Science, Economics, Geography, Psychology",4.1,Night,Semester preparation,Average,55,62,51,120,60,9,Library,False,83
+588,24,9th,5,"Economics, Computer Science, Mathematics, Geography, Chemistry",5.1,Afternoon,Master concepts,Good,80,84,79,120,25,4,Cafe,False,59
+589,19,9th,6,"Physics, Geography, Biology, History, English, Mathematics",3.3,Mixed,University entrance,Good,60,59,65,120,45,3,School,True,60
+590,24,10th,4,"Psychology, Economics, Computer Science, English",2.2,Afternoon,Score 90%+,Poor,52,42,100,60,60,2,Cafe,False,51
+591,18,12th,5,"Mathematics, Psychology, Physics, Chemistry, Computer Science",5.2,Evening,University entrance,Good,70,99,63,45,25,3,Mixed,True,89
+592,21,11th,4,"Computer Science, Physics, Biology, Psychology",7.4,Morning,Semester preparation,Good,98,50,69,30,45,1,Home,True,91
+593,15,11th,6,"Biology, Computer Science, History, Psychology, Physics, Mathematics",7.7,Morning,Master concepts,Excellent,93,74,61,120,60,8,Cafe,False,74
+594,19,9th,4,"Economics, Mathematics, History, Computer Science",3.4,Afternoon,Pass exams,Below Average,50,87,93,60,25,3,Cafe,True,77
+595,22,College,6,"Chemistry, Biology, English, Psychology, Computer Science, Mathematics",6.3,Morning,Master concepts,Average,80,81,97,120,60,7,Library,False,55
+596,25,College,3,"Mathematics, Chemistry, English",7.8,Afternoon,Competitive exams,Good,94,44,87,45,45,8,Mixed,True,51
+597,25,11th,4,"Economics, Psychology, Computer Science, Biology",8.1,Afternoon,Improve grades,Excellent,90,87,71,45,60,8,Mixed,False,94
+598,18,College,6,"Biology, Geography, History, Physics, Mathematics, Economics",6.8,Morning,Improve grades,Good,76,88,67,90,45,2,Library,True,65
+599,20,10th,6,"Geography, Economics, Mathematics, History, Psychology, Physics",4.8,Morning,Semester preparation,Below Average,58,95,96,45,25,6,Library,False,72
+600,22,College,3,"Biology, Economics, History",7.0,Afternoon,Competitive exams,Good,99,69,50,30,45,5,Cafe,False,45
+601,25,11th,6,"Physics, Chemistry, Mathematics, Computer Science, History, Biology",9.7,Evening,Pass exams,Good,85,92,55,90,30,6,Home,False,49
+602,17,11th,4,"Psychology, Biology, English, Physics",4.4,Evening,Improve grades,Below Average,70,65,75,30,50,5,Cafe,False,65
+603,16,12th,4,"Physics, Economics, English, Computer Science",9.5,Night,Semester preparation,Excellent,99,78,87,45,25,2,Library,True,74
+604,19,College,5,"Economics, Chemistry, English, Geography, Mathematics",4.9,Night,Improve grades,Below Average,75,47,52,60,30,7,Mixed,True,43
+605,18,10th,3,"Physics, Geography, Biology",5.0,Afternoon,Master concepts,Good,81,91,88,45,60,9,Library,True,54
+606,19,12th,6,"Psychology, Economics, Geography, Computer Science, English, Chemistry",5.8,Mixed,Score 90%+,Good,80,63,87,90,60,6,Cafe,True,84
+607,22,9th,7,"History, Computer Science, Physics, Economics, Chemistry, Biology, Psychology",5.5,Night,Score 90%+,Good,69,49,62,90,25,7,School,True,65
+608,24,9th,7,"English, History, Geography, Economics, Computer Science, Chemistry, Psychology",2.6,Morning,University entrance,Poor,60,95,51,60,50,9,Home,False,71
+609,25,College,3,"Biology, Economics, Psychology",9.0,Afternoon,Semester preparation,Excellent,93,51,70,120,30,7,School,True,41
+610,16,9th,6,"Economics, Computer Science, Chemistry, Mathematics, Psychology, Geography",5.2,Mixed,Score 90%+,Average,65,79,92,120,45,10,Library,True,85
+611,25,9th,3,"Biology, Geography, Mathematics",3.5,Morning,Improve grades,Below Average,58,43,69,30,50,1,Mixed,False,94
+612,19,11th,5,"Psychology, Computer Science, Mathematics, History, English",9.7,Night,Pass exams,Good,86,77,64,30,25,7,Home,False,67
+613,15,9th,3,"Biology, English, Mathematics",4.4,Mixed,Semester preparation,Good,56,84,70,30,45,4,Home,False,47
+614,24,9th,7,"Computer Science, Economics, Chemistry, English, History, Mathematics, Biology",2.3,Afternoon,Pass exams,Average,49,78,86,60,25,7,Library,True,52
+615,23,11th,7,"History, Geography, Mathematics, Economics, Physics, Computer Science, Psychology",4.1,Morning,Improve grades,Good,55,91,79,45,25,2,Library,False,68
+616,22,College,4,"Biology, Chemistry, English, Economics",5.6,Morning,Improve grades,Good,72,44,65,60,60,4,Home,True,42
+617,22,12th,7,"History, Psychology, Mathematics, English, Geography, Computer Science, Biology",7.7,Evening,Master concepts,Excellent,95,91,74,45,25,9,Library,False,56
+618,17,9th,3,"English, Economics, Chemistry",3.4,Mixed,Semester preparation,Below Average,61,64,79,30,50,1,Home,True,92
+619,17,9th,3,"Physics, Computer Science, Chemistry",3.4,Afternoon,Competitive exams,Below Average,73,44,86,30,60,6,Home,False,82
+620,22,12th,7,"Computer Science, Economics, Physics, Geography, Psychology, Chemistry, History",9.2,Evening,Score 90%+,Good,83,91,60,30,45,4,Library,True,54
+621,23,9th,5,"Mathematics, Computer Science, Geography, History, Biology",6.0,Morning,University entrance,Good,85,71,86,90,25,9,Home,False,49
+622,16,12th,6,"Chemistry, Mathematics, Computer Science, History, English, Psychology",6.9,Evening,Competitive exams,Average,83,41,50,120,60,4,School,False,72
+623,21,10th,5,"Geography, Chemistry, Mathematics, English, Computer Science",2.0,Morning,Score 90%+,Below Average,35,84,90,120,60,2,School,True,42
+624,24,12th,3,"Mathematics, English, Psychology",4.9,Night,Master concepts,Average,57,80,56,120,50,8,Library,True,49
+625,15,11th,5,"Economics, Geography, Physics, English, Chemistry",7.2,Morning,Semester preparation,Good,93,75,96,90,50,6,Cafe,True,88
+626,16,9th,5,"Chemistry, English, Mathematics, Geography, Physics",6.0,Night,Improve grades,Average,82,100,54,120,25,2,Mixed,True,65
+627,24,9th,4,"Biology, Economics, Psychology, English",5.3,Evening,Competitive exams,Average,83,41,64,90,60,3,School,True,92
+628,22,11th,4,"Geography, Psychology, Mathematics, Economics",9.6,Night,Improve grades,Good,96,98,86,90,60,3,Cafe,False,47
+629,18,12th,7,"English, History, Psychology, Mathematics, Computer Science, Chemistry, Geography",5.6,Afternoon,Master concepts,Good,65,72,97,60,25,10,Mixed,False,71
+630,23,11th,6,"History, Physics, Biology, Geography, Chemistry, Computer Science",9.8,Evening,Score 90%+,Good,87,85,78,30,30,2,Mixed,False,81
+631,17,11th,5,"Biology, Psychology, English, Computer Science, Economics",9.5,Morning,Score 90%+,Good,89,88,74,60,25,6,School,False,65
+632,20,11th,4,"History, Biology, Physics, Geography",4.2,Morning,University entrance,Average,65,76,75,45,50,1,School,False,84
+633,22,11th,7,"Chemistry, History, Geography, English, Psychology, Mathematics, Economics",7.7,Afternoon,Pass exams,Good,91,93,68,60,30,5,Library,True,86
+634,16,College,4,"Physics, English, Economics, Computer Science",5.8,Night,Score 90%+,Good,75,96,89,90,50,6,Cafe,False,90
+635,21,10th,3,"Physics, Computer Science, Psychology",4.1,Morning,University entrance,Below Average,68,94,79,45,50,9,Library,False,73
+636,24,College,3,"Computer Science, Economics, Chemistry",9.3,Mixed,Pass exams,Good,84,53,77,60,30,6,School,True,92
+637,19,11th,4,"Physics, Mathematics, Computer Science, Economics",4.6,Mixed,Semester preparation,Good,69,87,90,120,25,1,Library,False,84
+638,20,10th,7,"Computer Science, Physics, Chemistry, Mathematics, Biology, History, Geography",2.4,Afternoon,Master concepts,Below Average,53,53,91,30,50,5,Mixed,True,94
+639,25,9th,3,"Economics, Physics, Computer Science",5.3,Morning,Score 90%+,Average,70,86,81,60,30,10,Home,True,55
+640,20,College,4,"Geography, Psychology, Physics, English",9.7,Evening,University entrance,Good,86,49,85,30,45,6,Cafe,False,45
+641,20,12th,7,"Computer Science, English, Psychology, Economics, Physics, Chemistry, History",8.9,Mixed,University entrance,Good,89,50,68,90,30,7,Mixed,True,74
+642,17,10th,5,"Biology, Psychology, Mathematics, Geography, History",2.5,Morning,Pass exams,Poor,45,51,56,90,60,5,Mixed,True,60
+643,17,11th,3,"Physics, Geography, English",6.2,Evening,Improve grades,Good,78,93,71,30,25,10,Library,False,56
+644,19,10th,6,"Economics, English, Chemistry, History, Mathematics, Physics",5.3,Mixed,University entrance,Good,85,77,89,90,30,5,Cafe,False,40
+645,25,12th,6,"History, Psychology, English, Chemistry, Geography, Biology",5.8,Morning,Improve grades,Good,74,74,60,60,25,3,School,False,93
+646,15,College,6,"Psychology, Economics, Biology, History, English, Mathematics",5.2,Evening,Master concepts,Good,66,44,68,90,60,2,School,False,92
+647,17,12th,6,"Mathematics, Biology, Economics, Chemistry, Computer Science, English",8.7,Night,Semester preparation,Good,99,98,66,90,50,3,Mixed,False,53
+648,21,College,5,"History, Mathematics, Biology, English, Economics",7.7,Night,Semester preparation,Good,94,95,81,90,25,10,Mixed,True,82
+649,18,10th,5,"History, Psychology, Computer Science, English, Mathematics",3.1,Morning,Master concepts,Good,74,72,70,45,25,5,Home,False,93
+650,19,11th,3,"History, Biology, Physics",4.8,Night,University entrance,Below Average,71,91,80,90,50,9,Mixed,True,55
+651,23,12th,4,"Psychology, Biology, Chemistry, Mathematics",5.6,Afternoon,Semester preparation,Good,72,49,53,60,60,8,School,False,64
+652,22,9th,4,"Geography, Economics, Psychology, English",2.8,Mixed,Competitive exams,Poor,44,50,93,120,25,2,Cafe,False,56
+653,25,11th,7,"Psychology, Biology, Chemistry, Geography, Computer Science, Physics, English",5.0,Afternoon,Score 90%+,Good,67,87,76,45,25,2,Library,True,66
+654,15,9th,6,"Physics, History, Chemistry, Economics, Geography, Psychology",4.7,Afternoon,Pass exams,Average,71,92,83,45,45,3,Cafe,True,73
+655,21,College,4,"Computer Science, Geography, Physics, Economics",4.8,Morning,Semester preparation,Average,59,45,97,120,50,9,Home,False,69
+656,24,College,6,"Biology, Economics, Psychology, History, English, Geography",9.1,Afternoon,University entrance,Good,90,70,85,90,50,10,Mixed,False,86
+657,17,9th,6,"Biology, Chemistry, Mathematics, Psychology, History, Computer Science",3.5,Mixed,Semester preparation,Good,57,60,59,90,30,6,Cafe,False,60
+658,15,12th,3,"Physics, History, Economics",4.2,Morning,Master concepts,Average,60,80,84,60,45,10,Home,True,88
+659,19,10th,5,"Economics, Geography, Chemistry, Psychology, English",4.7,Evening,Master concepts,Good,65,92,70,60,60,3,Mixed,False,50
+660,24,11th,3,"Biology, History, Computer Science",4.6,Evening,Master concepts,Below Average,62,42,81,30,25,10,Home,True,45
+661,25,10th,4,"English, Geography, Economics, Computer Science",4.2,Morning,University entrance,Good,58,61,54,45,45,4,Library,True,69
+662,20,9th,3,"Mathematics, Economics, Biology",3.2,Mixed,Pass exams,Average,54,59,66,90,30,2,Library,True,42
+663,16,12th,4,"History, Physics, Chemistry, Psychology",9.5,Night,Improve grades,Good,85,40,96,60,50,7,Mixed,True,45
+664,22,9th,6,"Computer Science, Psychology, Mathematics, Biology, Chemistry, History",4.1,Afternoon,University entrance,Good,67,80,97,45,30,8,School,True,51
+665,23,College,6,"Geography, Physics, Psychology, History, Mathematics, Computer Science",5.2,Afternoon,Pass exams,Good,74,80,62,45,60,8,School,True,42
+666,23,11th,3,"Biology, Geography, Mathematics",5.2,Evening,Competitive exams,Good,82,60,80,120,60,6,Library,True,50
+667,21,10th,7,"History, Physics, Geography, English, Economics, Mathematics, Biology",5.5,Mixed,University entrance,Average,81,88,66,90,30,5,Mixed,True,86
+668,25,11th,4,"Computer Science, Mathematics, Economics, Geography",5.5,Mixed,University entrance,Good,82,85,83,60,25,9,School,False,49
+669,20,10th,4,"Psychology, Computer Science, History, Physics",5.8,Night,Semester preparation,Average,66,43,74,45,50,4,School,True,61
+670,22,9th,6,"Geography, Computer Science, English, Economics, Psychology, Physics",4.1,Night,University entrance,Good,75,86,54,90,30,8,Home,False,91
+671,18,11th,7,"Mathematics, Biology, Psychology, English, Economics, Chemistry, History",4.8,Morning,University entrance,Good,50,98,62,120,60,4,Cafe,True,72
+672,24,College,3,"Psychology, Geography, History",8.0,Afternoon,Pass exams,Excellent,80,50,50,90,30,9,Home,True,67
+673,15,11th,7,"History, Biology, Mathematics, Geography, Chemistry, Economics, Computer Science",8.3,Morning,Competitive exams,Good,96,62,62,60,30,5,Cafe,True,57
+674,15,12th,4,"Economics, Computer Science, Mathematics, Chemistry",6.1,Morning,Semester preparation,Good,71,47,86,90,45,8,Home,False,81
+675,18,College,4,"English, Physics, Psychology, Computer Science",4.7,Afternoon,Improve grades,Below Average,54,62,70,60,30,10,Mixed,True,49
+676,18,College,3,"Mathematics, Psychology, Computer Science",8.4,Afternoon,Competitive exams,Good,90,41,84,30,50,4,Home,True,94
+677,24,9th,6,"Psychology, Mathematics, Computer Science, Geography, Physics, Chemistry",2.6,Mixed,Score 90%+,Below Average,55,60,74,30,60,6,Library,False,58
+678,18,10th,5,"Computer Science, Geography, Mathematics, Economics, English",2.1,Morning,Score 90%+,Average,49,55,53,60,25,5,School,True,44
+679,24,12th,5,"History, English, Chemistry, Economics, Psychology",9.9,Evening,Master concepts,Good,95,93,66,120,45,5,Home,False,64
+680,20,9th,4,"Geography, Chemistry, English, Biology",2.6,Evening,Semester preparation,Average,56,58,73,30,60,4,School,True,92
+681,21,College,7,"Geography, Economics, Mathematics, Computer Science, Psychology, Biology, History",8.9,Night,Competitive exams,Good,95,63,72,120,30,3,School,True,51
+682,19,College,3,"Geography, Physics, Computer Science",9.2,Morning,University entrance,Excellent,90,80,74,30,45,10,Home,True,56
+683,19,10th,4,"English, History, Biology, Mathematics",3.2,Night,University entrance,Below Average,61,67,70,90,50,5,Mixed,True,53
+684,18,11th,4,"Computer Science, Psychology, Chemistry, Biology",7.9,Evening,Pass exams,Excellent,91,67,73,120,25,7,Cafe,True,45
+685,23,College,5,"English, Biology, Psychology, Computer Science, Physics",9.3,Mixed,Pass exams,Excellent,81,99,99,120,50,6,Library,True,48
+686,17,12th,3,"Physics, Economics, Mathematics",4.3,Morning,Pass exams,Good,58,84,92,120,50,6,Library,False,54
+687,25,College,3,"Geography, Mathematics, English",9.2,Afternoon,Pass exams,Good,87,82,78,120,25,9,Home,True,68
+688,17,11th,7,"Computer Science, Economics, Psychology, Geography, Mathematics, English, History",8.6,Morning,Competitive exams,Excellent,84,98,79,45,50,4,Cafe,False,92
+689,15,College,6,"Mathematics, Psychology, Computer Science, History, Chemistry, Economics",8.9,Mixed,University entrance,Good,93,48,63,120,45,10,Library,False,74
+690,25,11th,6,"English, Psychology, Economics, Biology, Chemistry, Geography",4.1,Evening,Score 90%+,Good,72,71,65,90,60,5,Cafe,False,68
+691,17,10th,7,"Physics, Mathematics, Psychology, Biology, Chemistry, Computer Science, History",3.6,Morning,Improve grades,Good,54,78,82,45,30,10,Mixed,False,88
+692,20,11th,4,"Mathematics, Chemistry, Biology, Computer Science",9.9,Morning,Pass exams,Good,84,56,53,120,60,8,Cafe,True,61
+693,25,10th,6,"Mathematics, Chemistry, History, Psychology, Economics, Physics",3.4,Mixed,Score 90%+,Good,54,70,59,45,60,10,School,False,85
+694,23,11th,4,"Geography, Computer Science, Psychology, Biology",6.2,Mixed,Score 90%+,Average,71,44,54,30,25,3,Home,False,84
+695,15,11th,4,"Geography, Economics, Biology, Chemistry",4.4,Evening,Semester preparation,Good,68,85,51,90,60,8,Home,False,83
+696,18,11th,7,"Biology, Mathematics, English, Psychology, History, Geography, Economics",8.2,Morning,Semester preparation,Good,86,72,100,90,45,8,School,False,70
+697,22,College,3,"Economics, Geography, Computer Science",4.8,Mixed,Pass exams,Average,57,97,59,90,25,10,Library,False,82
+698,16,10th,3,"Economics, Mathematics, Computer Science",5.3,Mixed,Competitive exams,Good,76,82,64,90,30,5,Library,True,59
+699,16,11th,6,"Computer Science, History, Biology, English, Economics, Psychology",8.3,Evening,Semester preparation,Good,87,46,100,60,60,2,Cafe,False,55
+700,20,12th,6,"English, Mathematics, Physics, Psychology, Chemistry, Computer Science",7.3,Morning,Improve grades,Good,95,65,64,60,25,4,Cafe,False,89
+701,23,12th,4,"English, Computer Science, History, Biology",5.8,Evening,Master concepts,Good,81,66,75,60,45,4,Library,True,68
+702,16,College,5,"Chemistry, Geography, Psychology, English, Physics",9.1,Afternoon,Improve grades,Good,86,52,98,30,25,6,Library,False,70
+703,16,12th,6,"Psychology, History, Geography, Chemistry, Computer Science, English",7.0,Night,Competitive exams,Good,87,95,51,120,45,2,Cafe,True,80
+704,15,College,4,"Computer Science, Biology, Chemistry, History",9.1,Afternoon,University entrance,Good,90,74,88,60,25,4,Mixed,True,86
+705,21,11th,4,"Psychology, Geography, Chemistry, History",9.8,Mixed,Improve grades,Good,98,62,83,30,60,3,Mixed,False,45
+706,17,11th,4,"History, Computer Science, Physics, Geography",5.6,Night,Improve grades,Good,76,96,79,90,25,2,Mixed,False,59
+707,21,College,5,"Biology, History, Computer Science, Geography, Mathematics",6.2,Afternoon,Pass exams,Good,75,62,50,120,60,4,Library,True,71
+708,17,11th,3,"History, Chemistry, Computer Science",9.8,Afternoon,Competitive exams,Good,91,59,78,90,50,3,Cafe,True,62
+709,16,10th,3,"Physics, Economics, Geography",4.7,Mixed,Master concepts,Below Average,55,84,63,45,25,10,Cafe,True,58
+710,17,10th,5,"History, Geography, Chemistry, Biology, English",2.1,Evening,Score 90%+,Below Average,35,46,55,30,30,9,Library,False,50
+711,16,College,4,"History, English, Physics, Biology",4.1,Evening,Improve grades,Below Average,60,71,67,30,25,2,Home,True,88
+712,21,11th,3,"Biology, Mathematics, Psychology",5.1,Afternoon,Score 90%+,Good,83,56,74,60,45,5,School,True,82
+713,24,10th,7,"History, Physics, Computer Science, English, Chemistry, Mathematics, Geography",5.5,Mixed,University entrance,Average,82,50,60,45,60,1,Cafe,True,92
+714,23,College,7,"Economics, Biology, Chemistry, Geography, English, Physics, Computer Science",6.9,Afternoon,Pass exams,Good,78,72,89,30,60,2,Library,False,88
+715,20,12th,7,"Economics, Biology, English, Computer Science, Physics, Geography, History",6.0,Mixed,Improve grades,Good,68,79,59,90,30,3,Cafe,False,54
+716,15,12th,5,"Biology, Economics, English, Physics, Computer Science",4.8,Mixed,Pass exams,Average,66,54,89,90,50,5,Library,False,56
+717,21,College,3,"English, Geography, Psychology",8.4,Mixed,University entrance,Good,83,60,51,90,60,9,Mixed,False,66
+718,15,10th,6,"Computer Science, Physics, English, Mathematics, Geography, History",2.9,Evening,Score 90%+,Average,48,66,93,60,30,6,Library,False,74
+719,23,9th,6,"Economics, English, Computer Science, History, Biology, Physics",3.7,Night,Master concepts,Average,63,58,69,45,25,9,Mixed,True,72
+720,18,10th,6,"Computer Science, English, Biology, Geography, Psychology, Economics",4.3,Mixed,University entrance,Average,56,96,62,30,45,7,School,False,59
+721,21,11th,4,"Physics, Economics, Chemistry, Computer Science",5.5,Mixed,Pass exams,Average,80,57,98,120,45,9,Mixed,False,84
+722,21,11th,6,"Chemistry, English, Computer Science, Economics, Biology, Psychology",8.0,Morning,Competitive exams,Good,87,65,85,30,30,6,Cafe,False,80
+723,21,12th,7,"Psychology, Biology, History, Chemistry, Physics, Geography, English",4.7,Morning,Master concepts,Below Average,59,54,80,45,30,10,Home,True,51
+724,16,10th,7,"Physics, Computer Science, Mathematics, English, Biology, Chemistry, Geography",2.9,Mixed,Master concepts,Poor,58,43,62,90,50,2,Mixed,True,71
+725,21,College,3,"Psychology, Biology, Chemistry",5.6,Mixed,Semester preparation,Average,66,78,85,60,60,4,School,False,58
+726,23,12th,3,"Biology, Geography, Economics",5.0,Mixed,Improve grades,Good,83,48,65,30,45,10,School,False,91
+727,15,College,4,"English, Economics, Physics, Geography",9.1,Night,Semester preparation,Good,80,54,92,90,30,2,School,True,58
+728,19,College,5,"Physics, Computer Science, Biology, History, Chemistry",6.5,Mixed,Competitive exams,Average,79,61,77,30,30,10,School,True,49
+729,16,College,3,"English, Mathematics, Psychology",6.4,Morning,Score 90%+,Good,68,86,76,120,50,5,Cafe,True,59
+730,20,11th,5,"Psychology, English, Geography, Mathematics, Biology",6.9,Morning,Master concepts,Good,65,72,78,30,25,8,Library,False,71
+731,24,10th,3,"Computer Science, Psychology, Economics",5.9,Mixed,Competitive exams,Average,74,91,100,60,60,3,Mixed,False,70
+732,17,10th,6,"Economics, Mathematics, History, Geography, Physics, English",5.4,Mixed,Competitive exams,Good,66,94,58,90,60,4,Cafe,False,95
+733,24,9th,5,"History, Computer Science, Mathematics, Biology, Geography",5.8,Evening,Pass exams,Average,66,76,51,45,30,3,Home,False,81
+734,15,12th,4,"Physics, History, English, Geography",8.2,Night,University entrance,Good,89,100,78,90,50,9,Home,False,74
+735,25,11th,5,"Mathematics, Economics, Computer Science, Chemistry, Psychology",8.4,Morning,Pass exams,Good,90,61,52,120,50,5,Cafe,True,77
+736,25,College,7,"English, Mathematics, Biology, Psychology, Chemistry, Physics, Computer Science",4.5,Night,Competitive exams,Below Average,50,53,64,90,45,7,School,False,41
+737,19,12th,7,"Biology, Economics, Physics, Psychology, Geography, Computer Science, Mathematics",8.0,Morning,Semester preparation,Excellent,82,81,63,60,30,10,Home,True,53
+738,23,10th,7,"Biology, Mathematics, Computer Science, Chemistry, Physics, Economics, Psychology",3.1,Night,Score 90%+,Average,65,82,73,60,50,10,Library,False,58
+739,24,11th,6,"Physics, English, Biology, Psychology, Computer Science, Chemistry",9.5,Morning,University entrance,Good,82,69,72,120,60,5,Cafe,False,67
+740,18,College,4,"Economics, History, Geography, English",5.0,Morning,Master concepts,Average,66,53,82,60,60,8,Mixed,True,42
+741,23,10th,3,"English, Chemistry, Biology",3.3,Night,University entrance,Below Average,72,89,73,120,60,8,School,True,54
+742,16,11th,7,"Mathematics, Psychology, Biology, Physics, Economics, Computer Science, English",5.9,Night,Master concepts,Average,77,58,83,30,50,4,Home,False,40
+743,18,9th,5,"Computer Science, Economics, History, Psychology, Mathematics",3.3,Afternoon,University entrance,Average,75,52,58,45,60,4,Mixed,False,83
+744,23,College,4,"Economics, Physics, History, Biology",9.4,Mixed,Semester preparation,Good,86,58,87,120,45,7,Cafe,True,76
+745,16,10th,7,"Mathematics, English, Biology, Computer Science, Geography, Economics, Psychology",3.7,Afternoon,Score 90%+,Below Average,61,77,94,45,45,4,Cafe,False,73
+746,19,College,5,"Computer Science, Psychology, Physics, English, Biology",9.9,Evening,Score 90%+,Excellent,97,51,91,45,30,4,Home,True,65
+747,25,10th,4,"Computer Science, Chemistry, History, English",5.8,Afternoon,Improve grades,Average,65,62,78,30,30,7,Library,True,40
+748,21,11th,3,"Computer Science, English, Physics",7.2,Evening,Master concepts,Good,94,69,75,45,60,1,Mixed,False,76
+749,16,12th,3,"Economics, Psychology, Biology",5.6,Evening,University entrance,Average,81,91,61,45,45,5,Cafe,True,89
+750,22,9th,7,"English, Geography, Biology, Mathematics, Chemistry, Physics, History",3.9,Mixed,Master concepts,Average,75,40,83,60,60,7,Library,True,78
+751,17,10th,5,"Mathematics, Economics, Physics, History, Computer Science",5.6,Morning,Semester preparation,Average,65,98,59,60,45,2,Home,False,63
+752,17,11th,3,"Mathematics, Biology, Economics",4.5,Night,Score 90%+,Good,67,82,52,30,45,2,Cafe,True,56
+753,20,9th,5,"History, Computer Science, English, Psychology, Mathematics",3.2,Afternoon,University entrance,Average,60,91,68,45,25,1,Home,True,86
+754,16,12th,6,"History, Biology, English, Economics, Geography, Physics",7.1,Afternoon,Score 90%+,Excellent,81,41,69,120,50,1,Mixed,True,65
+755,15,College,7,"Mathematics, Computer Science, English, History, Chemistry, Geography, Biology",4.9,Mixed,Competitive exams,Good,56,88,75,120,25,4,School,False,77
+756,18,9th,6,"Mathematics, Geography, English, Economics, Physics, History",2.3,Morning,Competitive exams,Average,39,51,59,45,60,5,Home,True,41
+757,20,College,4,"History, Physics, Mathematics, Biology",9.7,Night,Improve grades,Excellent,83,96,73,60,50,2,Home,False,60
+758,21,9th,4,"Physics, Mathematics, Economics, Psychology",3.2,Mixed,University entrance,Good,52,48,53,60,30,4,Library,False,59
+759,24,10th,6,"Biology, Chemistry, Economics, Computer Science, Psychology, History",2.5,Afternoon,Competitive exams,Average,47,72,96,60,50,4,Home,True,74
+760,24,College,4,"Economics, Chemistry, Physics, Biology",7.8,Night,Score 90%+,Good,100,66,71,30,30,3,School,True,60
+761,25,9th,4,"English, Mathematics, Chemistry, Computer Science",5.3,Mixed,Semester preparation,Good,66,57,81,90,25,2,School,True,58
+762,16,College,3,"Mathematics, Physics, Chemistry",9.7,Night,Semester preparation,Good,92,96,89,90,45,7,Mixed,True,55
+763,17,College,4,"History, English, Geography, Physics",4.8,Evening,Competitive exams,Average,74,85,56,90,45,7,School,True,83
+764,22,9th,7,"Mathematics, Biology, Economics, Psychology, Geography, History, Chemistry",2.2,Night,Improve grades,Poor,57,63,54,60,50,7,Home,False,94
+765,17,College,4,"Computer Science, Mathematics, Biology, Geography",7.3,Afternoon,Semester preparation,Excellent,95,77,99,90,25,8,Library,False,49
+766,21,10th,7,"Chemistry, Physics, History, Economics, English, Biology, Geography",2.1,Mixed,Semester preparation,Average,49,72,77,30,50,9,Library,True,58
+767,18,9th,6,"Physics, Biology, History, Geography, English, Mathematics",3.2,Night,Master concepts,Average,54,89,77,30,25,2,Mixed,True,70
+768,22,9th,3,"English, Chemistry, Biology",2.4,Evening,Score 90%+,Below Average,54,87,82,90,45,5,School,True,42
+769,16,10th,3,"Geography, Economics, Biology",4.6,Mixed,Competitive exams,Average,68,70,92,120,60,4,Mixed,False,89
+770,20,11th,3,"Economics, Physics, Chemistry",4.6,Morning,Improve grades,Below Average,56,90,81,30,45,7,Cafe,True,79
+771,18,9th,5,"Chemistry, History, English, Mathematics, Physics",5.6,Morning,Competitive exams,Good,66,61,71,90,45,6,Mixed,False,54
+772,19,9th,3,"Economics, History, Computer Science",4.7,Afternoon,Competitive exams,Good,75,99,99,60,25,9,School,False,61
+773,18,9th,7,"Psychology, Geography, History, English, Biology, Physics, Mathematics",2.7,Mixed,Improve grades,Below Average,53,56,89,90,45,4,Cafe,False,80
+774,18,9th,4,"Chemistry, Geography, Computer Science, English",5.7,Morning,University entrance,Good,84,59,78,30,30,1,Cafe,False,62
+775,18,College,3,"English, Economics, Psychology",8.8,Mixed,Improve grades,Good,82,67,73,90,25,1,Home,True,51
+776,18,10th,5,"Psychology, Geography, English, Chemistry, Physics",3.4,Night,Competitive exams,Below Average,63,86,51,60,30,10,Cafe,False,76
+777,20,College,6,"Biology, Computer Science, Geography, Psychology, Mathematics, Economics",8.3,Evening,Improve grades,Excellent,89,43,73,120,60,4,Cafe,False,85
+778,20,College,5,"Mathematics, Computer Science, English, Psychology, Geography",9.3,Evening,Competitive exams,Good,95,67,96,90,30,7,School,False,53
+779,21,10th,6,"Physics, History, Chemistry, Psychology, Geography, Economics",3.5,Night,University entrance,Below Average,73,68,65,120,50,4,School,True,44
+780,25,9th,4,"Chemistry, History, Psychology, Biology",2.8,Morning,Score 90%+,Average,59,54,63,60,30,8,School,False,69
+781,23,College,5,"Psychology, Geography, Physics, Mathematics, Biology",7.5,Night,Pass exams,Good,84,91,68,30,25,8,Home,True,92
+782,18,12th,7,"Psychology, Economics, Geography, English, History, Biology, Mathematics",6.6,Evening,Semester preparation,Average,68,57,64,45,60,10,Home,False,64
+783,17,College,3,"Chemistry, Biology, History",5.0,Mixed,Pass exams,Good,73,66,89,30,30,1,Mixed,False,42
+784,15,College,4,"History, Geography, Physics, Computer Science",9.0,Night,Score 90%+,Excellent,91,51,54,120,30,2,School,False,56
+785,22,10th,6,"English, Computer Science, Economics, Psychology, Geography, History",2.2,Night,Semester preparation,Poor,44,76,67,120,30,8,Cafe,True,71
+786,20,11th,4,"History, Mathematics, Economics, Geography",7.8,Morning,Pass exams,Good,96,48,78,30,25,2,Home,False,54
+787,19,11th,4,"Economics, Computer Science, Psychology, Biology",8.0,Night,Master concepts,Good,90,43,52,45,30,5,Library,False,92
+788,15,12th,4,"English, Physics, Psychology, Biology",7.0,Mixed,University entrance,Excellent,84,47,76,30,50,5,School,False,50
+789,23,10th,4,"Physics, Psychology, Geography, Biology",5.7,Afternoon,Score 90%+,Average,75,94,59,120,25,3,Home,False,84
+790,24,College,6,"Biology, Physics, Computer Science, English, Psychology, Economics",6.1,Night,Semester preparation,Good,80,65,76,30,30,1,Mixed,True,87
+791,24,12th,5,"English, Psychology, Geography, Physics, Mathematics",8.2,Morning,Semester preparation,Excellent,85,51,100,45,30,8,School,False,91
+792,17,11th,5,"Mathematics, History, Biology, Economics, English",6.1,Night,Improve grades,Good,71,89,87,120,50,8,Mixed,True,79
+793,23,9th,6,"Economics, History, Chemistry, Geography, Biology, Physics",6.0,Mixed,University entrance,Average,78,47,78,60,25,1,Library,True,87
+794,19,College,4,"Mathematics, Economics, Chemistry, Geography",6.4,Mixed,University entrance,Good,78,75,100,30,30,8,Home,True,84
+795,20,10th,7,"History, Physics, Mathematics, Computer Science, English, Geography, Chemistry",5.9,Night,Master concepts,Good,75,48,95,120,60,4,Library,False,67
+796,22,11th,5,"Psychology, Physics, History, Biology, Chemistry",5.2,Evening,Master concepts,Average,69,87,51,120,30,1,Library,True,87
+797,21,9th,4,"Geography, Economics, Chemistry, Physics",5.3,Mixed,Semester preparation,Average,78,64,90,60,25,1,Cafe,False,76
+798,21,12th,4,"Psychology, Chemistry, History, English",4.4,Morning,Master concepts,Good,58,97,57,30,30,8,Mixed,False,75
+799,18,12th,4,"Psychology, Chemistry, Mathematics, English",8.4,Mixed,Improve grades,Good,85,96,60,60,25,2,Cafe,False,64
+800,23,College,7,"History, Computer Science, Physics, Geography, Mathematics, Biology, Chemistry",4.3,Night,Improve grades,Good,57,48,96,120,60,4,School,False,54
+801,24,12th,6,"Geography, Biology, English, Computer Science, Chemistry, Economics",8.3,Mixed,Master concepts,Good,93,56,92,45,25,1,School,True,56
+802,21,9th,5,"Economics, Psychology, Biology, Chemistry, Computer Science",4.0,Evening,Pass exams,Below Average,71,47,94,30,25,10,School,True,49
+803,15,10th,7,"Geography, Computer Science, English, Chemistry, Psychology, History, Mathematics",3.3,Afternoon,Competitive exams,Average,50,63,57,30,25,8,Mixed,False,62
+804,16,10th,7,"Economics, Geography, History, Computer Science, Chemistry, Biology, Physics",4.7,Afternoon,Score 90%+,Below Average,68,96,75,60,25,8,Home,True,79
+805,18,9th,7,"English, Biology, Chemistry, Psychology, Computer Science, Physics, Mathematics",5.1,Morning,Score 90%+,Good,68,41,86,60,25,4,Home,False,55
+806,16,9th,6,"English, Chemistry, Psychology, Mathematics, Computer Science, Biology",5.4,Afternoon,Semester preparation,Average,69,79,75,90,45,8,Home,True,60
+807,15,10th,5,"Chemistry, Geography, Psychology, Economics, English",5.4,Mixed,Master concepts,Good,78,94,100,60,30,8,Mixed,True,78
+808,25,11th,7,"Physics, English, Psychology, History, Biology, Mathematics, Geography",7.4,Night,University entrance,Good,86,98,50,60,50,9,Mixed,True,93
+809,25,12th,3,"English, Chemistry, Mathematics",6.6,Night,Score 90%+,Average,65,54,72,120,60,7,Cafe,True,77
+810,25,9th,5,"History, Geography, Biology, Computer Science, Physics",4.0,Mixed,University entrance,Below Average,70,52,71,90,25,1,Mixed,False,53
+811,15,College,3,"Physics, Chemistry, History",6.7,Morning,Improve grades,Average,80,48,94,90,30,8,Mixed,False,92
+812,22,11th,6,"Chemistry, Computer Science, Psychology, Mathematics, Physics, History",9.8,Night,Master concepts,Good,83,67,69,45,50,8,Mixed,False,69
+813,25,College,4,"English, Economics, Mathematics, Psychology",4.7,Evening,Semester preparation,Average,63,59,85,120,30,10,Cafe,False,46
+814,17,10th,4,"Economics, Physics, Geography, Psychology",5.4,Evening,Competitive exams,Average,67,98,65,30,25,10,Library,True,53
+815,20,9th,5,"English, Geography, History, Computer Science, Chemistry",5.3,Afternoon,Pass exams,Average,85,89,75,90,50,6,Cafe,True,68
+816,24,College,4,"Biology, Geography, Psychology, Physics",7.3,Afternoon,University entrance,Good,89,48,72,90,60,1,School,True,90
+817,17,11th,7,"Chemistry, Geography, Computer Science, Economics, Mathematics, English, Physics",8.1,Mixed,Master concepts,Excellent,82,53,95,120,60,7,School,True,84
+818,16,10th,6,"Geography, English, Chemistry, Biology, Psychology, Economics",2.0,Evening,University entrance,Poor,53,92,73,60,50,9,Cafe,True,59
+819,16,9th,6,"Economics, English, Computer Science, History, Mathematics, Chemistry",5.8,Morning,Master concepts,Good,80,69,64,30,50,5,Mixed,False,75
+820,20,11th,3,"History, Geography, Biology",9.5,Mixed,Pass exams,Good,81,65,96,45,60,8,Home,True,49
+821,16,9th,3,"Biology, Economics, English",5.5,Night,Score 90%+,Good,66,63,59,90,45,1,Mixed,True,72
+822,25,11th,3,"Physics, English, History",4.0,Night,University entrance,Below Average,50,71,80,60,30,9,Cafe,True,88
+823,24,12th,6,"Biology, Psychology, History, Mathematics, Chemistry, Economics",7.5,Night,Pass exams,Good,84,67,62,90,45,6,Cafe,True,45
+824,25,12th,3,"Geography, Physics, Biology",9.6,Afternoon,Competitive exams,Excellent,86,100,70,30,60,3,School,False,49
+825,21,College,3,"History, Chemistry, Physics",5.8,Morning,Semester preparation,Good,75,69,78,45,45,6,Cafe,True,76
+826,25,9th,6,"History, Physics, Mathematics, Computer Science, Biology, Psychology",4.5,Afternoon,Score 90%+,Good,68,70,100,90,50,8,Home,False,59
+827,19,College,7,"Economics, Psychology, Biology, History, Geography, English, Chemistry",9.0,Night,Improve grades,Good,93,46,78,30,45,4,Home,True,94
+828,25,10th,6,"English, Physics, Computer Science, Psychology, Chemistry, History",2.6,Afternoon,Pass exams,Below Average,47,72,95,30,30,10,Home,True,58
+829,20,12th,4,"Physics, Economics, Mathematics, English",9.0,Mixed,University entrance,Good,99,64,96,30,60,2,Cafe,True,77
+830,24,9th,4,"Biology, History, English, Mathematics",4.8,Morning,Semester preparation,Below Average,60,85,93,120,25,3,School,False,43
+831,24,9th,5,"Geography, Biology, Psychology, Computer Science, Chemistry",4.8,Mixed,Pass exams,Below Average,60,59,73,120,60,6,Library,False,70
+832,16,12th,6,"Economics, Psychology, Physics, Chemistry, English, Geography",6.7,Afternoon,Master concepts,Average,74,69,90,120,60,5,School,False,47
+833,25,9th,3,"Computer Science, History, Biology",5.6,Morning,Pass exams,Good,85,97,65,60,30,2,Mixed,True,43
+834,16,9th,4,"History, Psychology, Mathematics, Economics",2.2,Afternoon,Improve grades,Poor,49,57,59,45,30,8,Home,False,89
+835,17,12th,4,"Biology, Economics, Physics, Chemistry",9.3,Evening,Score 90%+,Good,91,71,58,45,50,4,Cafe,False,73
+836,17,10th,4,"Computer Science, Mathematics, Biology, English",4.3,Evening,Pass exams,Average,73,40,67,120,50,3,Library,False,43
+837,16,9th,5,"Chemistry, History, Biology, Psychology, Physics",3.5,Evening,Score 90%+,Below Average,55,48,100,90,50,2,Home,True,64
+838,24,12th,5,"Geography, Computer Science, Physics, Psychology, English",4.6,Mixed,Improve grades,Average,66,57,51,45,60,8,School,True,42
+839,18,12th,3,"Chemistry, Mathematics, Computer Science",9.0,Evening,University entrance,Excellent,98,91,78,90,25,9,Library,False,76
+840,23,9th,3,"Computer Science, Physics, Mathematics",3.1,Night,Score 90%+,Average,70,78,52,45,60,10,School,False,85
+841,21,10th,4,"Biology, Psychology, History, Physics",2.7,Morning,Master concepts,Average,44,93,59,90,50,6,Mixed,False,63
+842,15,10th,5,"English, Biology, Computer Science, Geography, Psychology",3.1,Night,University entrance,Below Average,75,74,84,60,30,10,Home,False,77
+843,19,College,4,"Mathematics, English, Geography, Biology",6.9,Mixed,Semester preparation,Good,79,99,94,45,45,4,School,False,83
+844,18,12th,4,"Chemistry, Biology, Computer Science, Psychology",5.4,Afternoon,Improve grades,Good,77,74,73,45,25,5,Library,True,88
+845,15,12th,3,"Chemistry, Computer Science, Geography",5.9,Morning,University entrance,Average,65,58,72,90,60,10,School,False,94
+846,19,9th,6,"Chemistry, English, Psychology, Physics, Computer Science, Biology",4.4,Mixed,Competitive exams,Below Average,73,46,78,45,60,4,Mixed,True,48
+847,15,11th,4,"Mathematics, Psychology, Biology, English",7.3,Night,Improve grades,Good,99,90,65,60,60,8,Cafe,True,83
+848,20,10th,7,"English, Psychology, History, Geography, Computer Science, Chemistry, Economics",2.8,Night,Semester preparation,Poor,53,73,66,120,60,4,Cafe,True,73
+849,24,12th,5,"Physics, Computer Science, Geography, Economics, English",4.1,Mixed,Improve grades,Average,72,93,76,60,60,4,Library,True,57
+850,16,10th,7,"History, Psychology, Physics, English, Biology, Economics, Geography",4.1,Morning,Master concepts,Good,67,89,85,45,60,10,Home,True,64
+851,20,12th,4,"English, Economics, Psychology, Geography",4.9,Night,Score 90%+,Below Average,56,74,76,60,60,6,Cafe,False,49
+852,21,10th,6,"Geography, History, Biology, Physics, Economics, Mathematics",3.6,Mixed,Competitive exams,Average,62,87,57,120,25,2,School,True,86
+853,24,12th,5,"Economics, Biology, Computer Science, Physics, English",9.9,Evening,Master concepts,Good,89,61,90,30,60,8,Library,True,43
+854,15,12th,5,"Biology, History, Psychology, Chemistry, Physics",9.2,Mixed,Competitive exams,Excellent,95,48,63,60,60,5,School,True,56
+855,17,College,7,"Psychology, English, Chemistry, History, Geography, Biology, Physics",5.7,Evening,Semester preparation,Average,79,97,66,120,60,7,Home,False,50
+856,21,11th,3,"Chemistry, English, Computer Science",7.4,Morning,Semester preparation,Good,90,83,50,120,50,9,School,True,73
+857,24,11th,7,"History, Geography, Physics, Psychology, Chemistry, Mathematics, Economics",9.0,Mixed,Master concepts,Good,100,54,66,30,25,6,Cafe,False,94
+858,24,College,5,"Physics, Economics, Chemistry, Biology, Geography",4.9,Evening,Pass exams,Below Average,68,99,94,30,30,3,Home,False,86
+859,24,9th,7,"Biology, Psychology, Mathematics, Chemistry, History, Economics, Computer Science",2.5,Evening,Semester preparation,Poor,56,52,92,30,25,4,School,True,85
+860,23,11th,4,"English, Mathematics, History, Computer Science",5.7,Morning,Master concepts,Good,73,47,56,30,30,1,School,False,68
+861,20,9th,4,"Physics, Mathematics, Chemistry, Biology",3.0,Mixed,Semester preparation,Good,67,40,57,90,25,1,Library,True,90
+862,18,College,7,"Physics, Economics, History, Computer Science, Mathematics, Biology, Chemistry",8.9,Evening,Competitive exams,Good,93,57,76,90,25,8,Cafe,False,82
+863,18,9th,7,"History, English, Mathematics, Physics, Geography, Economics, Computer Science",4.6,Mixed,Competitive exams,Below Average,71,51,60,90,25,9,School,True,46
+864,23,College,6,"History, Psychology, Geography, Physics, Computer Science, Economics",7.1,Mixed,Score 90%+,Excellent,83,62,78,120,60,5,Cafe,True,54
+865,18,College,4,"Economics, Chemistry, Biology, Psychology",4.6,Evening,Master concepts,Below Average,65,76,90,120,50,2,School,False,70
+866,18,12th,4,"Computer Science, Chemistry, Geography, History",6.5,Evening,Score 90%+,Good,77,75,87,90,60,1,Cafe,False,41
+867,22,College,6,"Mathematics, Chemistry, Geography, Biology, Computer Science, Psychology",6.9,Mixed,Master concepts,Average,75,100,61,90,25,2,Home,False,40
+868,22,10th,3,"Geography, History, Economics",2.9,Morning,Competitive exams,Average,40,52,93,120,60,9,Home,False,94
+869,22,11th,5,"Biology, Physics, Chemistry, Psychology, Economics",4.3,Mixed,University entrance,Below Average,52,97,57,60,25,6,Mixed,True,66
+870,18,9th,7,"Biology, Geography, History, Chemistry, Economics, English, Computer Science",5.4,Afternoon,Score 90%+,Average,85,68,57,90,30,7,Cafe,True,54
+871,18,11th,3,"English, Biology, Psychology",8.9,Evening,Improve grades,Good,88,65,81,45,50,10,School,False,66
+872,25,11th,7,"English, Geography, Biology, History, Mathematics, Economics, Computer Science",7.5,Night,Master concepts,Good,93,51,69,60,50,8,Cafe,True,40
+873,20,10th,4,"Psychology, Geography, Mathematics, Biology",4.1,Mixed,Semester preparation,Good,70,82,60,30,50,5,Mixed,True,93
+874,16,12th,6,"Biology, Computer Science, Mathematics, Chemistry, Economics, Psychology",7.0,Morning,University entrance,Excellent,90,69,96,30,30,1,Mixed,False,78
+875,19,11th,4,"Psychology, History, Economics, Chemistry",7.0,Mixed,Score 90%+,Excellent,88,72,99,45,45,2,Library,False,66
+876,24,9th,5,"Physics, Economics, Biology, Mathematics, Computer Science",4.2,Mixed,Pass exams,Below Average,58,79,79,120,50,6,School,True,60
+877,21,10th,3,"Economics, History, Geography",3.1,Night,Master concepts,Below Average,74,99,68,60,25,2,Library,False,76
+878,15,9th,6,"History, Psychology, Computer Science, Chemistry, Biology, Geography",3.4,Night,Competitive exams,Average,66,70,61,120,45,6,Cafe,False,88
+879,16,College,5,"English, Biology, Chemistry, Geography, Mathematics",9.8,Afternoon,Semester preparation,Good,80,77,83,120,45,3,Cafe,False,42
+880,24,College,3,"Geography, Psychology, Biology",4.5,Evening,Pass exams,Below Average,68,63,79,90,50,10,Library,True,90
+881,25,10th,4,"History, Mathematics, Economics, Physics",2.1,Morning,Semester preparation,Poor,50,86,68,120,45,7,School,True,71
+882,24,9th,4,"Psychology, Chemistry, Mathematics, Economics",5.3,Morning,Semester preparation,Average,68,45,60,90,25,1,Mixed,True,72
+883,16,12th,5,"English, Chemistry, Mathematics, Computer Science, Economics",8.1,Night,University entrance,Excellent,91,59,75,90,60,2,School,True,60
+884,15,12th,6,"Psychology, Economics, Mathematics, Computer Science, Chemistry, English",9.2,Afternoon,Pass exams,Good,80,57,72,45,30,10,Library,False,55
+885,17,9th,3,"English, Psychology, Mathematics",2.1,Evening,Pass exams,Average,43,43,89,120,45,1,Home,True,90
+886,19,9th,3,"Computer Science, Chemistry, Biology",5.7,Afternoon,University entrance,Good,70,74,74,45,60,10,Cafe,True,87
+887,20,12th,4,"Economics, Physics, Geography, History",5.6,Mixed,Semester preparation,Average,66,40,66,30,25,3,Cafe,False,65
+888,21,9th,6,"Geography, English, Biology, Mathematics, History, Chemistry",5.1,Night,University entrance,Average,74,94,89,45,60,10,Home,True,53
+889,17,9th,3,"History, English, Chemistry",4.2,Evening,Semester preparation,Average,68,93,77,60,60,8,Library,True,73
+890,18,12th,5,"Chemistry, Biology, Geography, Mathematics, Physics",6.8,Evening,Score 90%+,Average,84,97,97,90,50,8,Mixed,False,62
+891,22,11th,7,"Chemistry, Geography, Economics, Computer Science, Mathematics, Psychology, English",4.6,Morning,Pass exams,Below Average,54,47,87,90,30,4,Library,True,77
+892,15,College,5,"Biology, Economics, English, Chemistry, Psychology",9.5,Mixed,Semester preparation,Excellent,95,63,56,45,45,8,Home,True,45
+893,25,12th,5,"Computer Science, Physics, Mathematics, Economics, Chemistry",9.3,Mixed,University entrance,Excellent,86,51,51,60,60,3,School,True,61
+894,21,11th,6,"Physics, English, Geography, Psychology, Biology, History",5.2,Evening,Competitive exams,Good,68,70,65,60,45,8,Cafe,False,51
+895,17,12th,6,"Chemistry, Computer Science, English, Mathematics, Physics, Biology",10.0,Mixed,Improve grades,Excellent,90,87,50,30,25,8,Cafe,False,76
+896,16,12th,3,"Biology, English, Economics",5.2,Night,University entrance,Average,76,94,77,45,50,8,School,True,82
+897,19,9th,3,"History, English, Mathematics",3.0,Morning,University entrance,Average,56,97,57,90,50,2,Cafe,True,85
+898,22,11th,3,"Economics, History, Psychology",5.3,Night,Pass exams,Good,67,88,52,120,50,2,Home,True,48
+899,23,12th,6,"Chemistry, Psychology, Biology, Physics, Economics, English",10.0,Afternoon,Master concepts,Good,100,71,84,30,45,8,Mixed,False,65
+900,21,College,7,"Psychology, Computer Science, History, Geography, Economics, Biology, Chemistry",6.4,Evening,Competitive exams,Average,80,51,54,90,25,10,Library,False,81
+901,24,11th,5,"Psychology, History, Geography, Chemistry, Biology",4.6,Night,Semester preparation,Below Average,68,93,85,120,30,5,School,False,57
+902,16,9th,4,"History, Economics, Biology, Mathematics",4.7,Morning,University entrance,Average,50,72,96,120,30,2,Home,False,77
+903,19,9th,3,"Economics, Geography, Physics",3.6,Mixed,Semester preparation,Below Average,62,69,78,90,30,4,Cafe,False,73
+904,17,12th,3,"Geography, Mathematics, History",9.4,Mixed,Semester preparation,Good,100,94,50,30,25,3,Home,True,79
+905,17,12th,5,"Geography, Chemistry, Biology, Computer Science, Physics",8.7,Mixed,Competitive exams,Good,95,72,52,60,45,7,Library,False,85
+906,20,12th,6,"Economics, History, Biology, Mathematics, Physics, Chemistry",4.9,Mixed,Master concepts,Below Average,59,44,56,120,45,8,Cafe,True,79
+907,15,10th,5,"Economics, Psychology, Computer Science, Physics, Geography",3.2,Afternoon,Competitive exams,Below Average,54,41,52,30,60,7,School,False,75
+908,16,10th,5,"History, Computer Science, Biology, Psychology, Economics",5.4,Morning,Master concepts,Good,70,91,60,120,45,8,Mixed,True,52
+909,17,College,5,"Mathematics, English, History, Geography, Chemistry",7.0,Afternoon,Pass exams,Good,85,98,80,45,45,2,Mixed,True,55
+910,15,12th,4,"English, Geography, Psychology, Mathematics",4.4,Night,Pass exams,Average,61,42,70,90,30,4,Mixed,True,40
+911,16,College,3,"Biology, Physics, Mathematics",7.0,Morning,Improve grades,Good,83,44,59,120,60,4,Home,True,53
+912,18,12th,6,"Mathematics, Economics, Computer Science, Chemistry, Physics, Biology",6.2,Morning,University entrance,Average,74,76,50,60,50,4,Cafe,True,54
+913,18,College,7,"Computer Science, Mathematics, Physics, Psychology, Economics, Geography, Chemistry",9.9,Afternoon,Improve grades,Excellent,97,74,59,45,50,4,Mixed,False,64
+914,23,12th,5,"Biology, Chemistry, History, Computer Science, Psychology",6.6,Afternoon,Score 90%+,Average,83,97,86,60,50,2,Library,True,76
+915,23,9th,4,"English, History, Geography, Physics",5.0,Afternoon,University entrance,Good,77,81,82,60,25,10,Mixed,False,67
+916,23,10th,7,"English, Mathematics, Geography, Economics, Computer Science, Physics, History",3.6,Morning,Improve grades,Below Average,60,44,70,45,45,1,Home,True,66
+917,16,College,6,"Economics, Biology, English, History, Chemistry, Geography",5.1,Morning,Master concepts,Good,68,50,68,90,50,1,Library,False,85
+918,21,10th,4,"Economics, Computer Science, Chemistry, Mathematics",2.7,Afternoon,Improve grades,Average,51,41,66,30,25,9,School,True,72
+919,23,10th,4,"Geography, Chemistry, Physics, Economics",2.4,Night,Improve grades,Poor,56,44,76,120,60,10,School,False,70
+920,17,College,4,"Computer Science, Chemistry, Geography, Physics",8.3,Morning,Master concepts,Good,81,66,73,30,25,4,School,True,43
+921,18,10th,4,"Chemistry, Computer Science, Physics, Psychology",4.1,Afternoon,Master concepts,Below Average,50,44,93,60,60,1,Cafe,True,57
+922,20,College,4,"Geography, History, English, Biology",5.3,Mixed,University entrance,Good,73,86,50,60,30,7,School,True,43
+923,19,12th,4,"Computer Science, Psychology, Physics, Chemistry",7.8,Evening,Improve grades,Good,91,86,95,45,30,9,Home,True,61
+924,21,11th,3,"Geography, Economics, Biology",7.9,Morning,Pass exams,Good,90,63,71,30,50,5,School,False,84
+925,22,College,5,"Economics, Computer Science, Chemistry, Psychology, Physics",6.1,Night,Improve grades,Good,66,69,83,60,25,2,Cafe,False,41
+926,17,11th,7,"Biology, History, Computer Science, Chemistry, Mathematics, Physics, Economics",8.5,Evening,Semester preparation,Excellent,84,59,55,45,45,5,Home,False,70
+927,19,9th,3,"Chemistry, Computer Science, Economics",5.1,Afternoon,Improve grades,Good,70,53,53,120,30,7,School,True,54
+928,16,12th,5,"Computer Science, Physics, Chemistry, English, Mathematics",10.0,Morning,Competitive exams,Good,98,69,51,30,50,10,Mixed,False,64
+929,24,9th,7,"Economics, Biology, Physics, History, Geography, Computer Science, English",4.3,Evening,Improve grades,Average,56,79,92,120,25,1,Cafe,False,76
+930,21,11th,6,"Economics, English, Geography, Chemistry, History, Biology",4.3,Mixed,Improve grades,Good,54,91,50,60,50,7,School,False,53
+931,18,12th,3,"English, Chemistry, History",7.3,Night,Pass exams,Good,88,59,100,60,50,1,Mixed,True,70
+932,18,10th,6,"Chemistry, Biology, History, Psychology, Physics, Mathematics",2.9,Mixed,Master concepts,Poor,41,81,61,30,25,6,Library,True,48
+933,24,11th,3,"Chemistry, History, English",5.8,Night,Master concepts,Average,75,90,95,120,45,4,Mixed,False,48
+934,19,12th,4,"Physics, English, Mathematics, Chemistry",6.6,Morning,Pass exams,Average,82,80,94,45,30,9,Library,False,74
+935,23,College,4,"Biology, Psychology, Economics, Geography",8.4,Morning,Score 90%+,Good,82,55,75,120,50,5,Library,False,88
+936,25,College,3,"Computer Science, Psychology, History",9.6,Night,Competitive exams,Good,98,73,77,45,50,10,School,True,71
+937,18,11th,6,"History, Chemistry, Mathematics, Biology, Geography, Computer Science",4.5,Mixed,Competitive exams,Average,53,61,98,30,45,9,Home,False,48
+938,18,9th,7,"Physics, Psychology, Geography, Computer Science, Chemistry, English, Economics",5.0,Morning,University entrance,Good,70,73,52,90,60,5,Home,True,46
+939,16,10th,7,"Computer Science, Geography, Mathematics, English, Biology, Economics, Physics",4.7,Evening,Improve grades,Below Average,53,53,89,90,50,7,Mixed,True,95
+940,15,College,5,"History, Physics, Geography, Mathematics, Economics",9.3,Evening,Master concepts,Excellent,83,60,72,60,45,6,Mixed,False,48
+941,18,9th,3,"English, Chemistry, Biology",5.6,Night,Pass exams,Average,70,66,60,90,50,1,Mixed,True,93
+942,22,12th,4,"Biology, Computer Science, Chemistry, Psychology",6.1,Night,Improve grades,Good,77,86,78,120,30,3,Cafe,True,41
+943,17,9th,4,"English, Physics, Psychology, Biology",5.9,Morning,Pass exams,Average,83,68,84,120,30,3,Mixed,True,95
+944,25,College,7,"Psychology, English, Geography, Chemistry, Biology, History, Economics",6.8,Evening,Pass exams,Good,65,64,85,120,45,1,Mixed,True,82
+945,15,11th,5,"English, Mathematics, History, Chemistry, Computer Science",7.1,Night,Improve grades,Good,83,97,78,60,50,5,School,False,67
+946,23,College,5,"Physics, English, Geography, Mathematics, Biology",8.6,Mixed,Competitive exams,Good,84,44,63,30,25,7,Cafe,True,78
+947,25,12th,5,"Chemistry, History, Psychology, Mathematics, English",6.2,Mixed,Score 90%+,Good,68,42,53,30,30,7,Mixed,False,75
+948,21,College,4,"Economics, English, Geography, Physics",8.7,Morning,Improve grades,Good,89,43,94,120,25,9,Home,True,67
+949,21,9th,7,"Biology, Psychology, Computer Science, Economics, English, Physics, Chemistry",2.3,Night,Master concepts,Poor,44,85,61,60,25,8,Mixed,True,41
+950,24,11th,3,"English, Psychology, Geography",8.7,Afternoon,Competitive exams,Good,97,88,84,120,60,4,Mixed,False,63
+951,16,College,7,"Psychology, Computer Science, Geography, Economics, Mathematics, Chemistry, History",8.2,Mixed,Pass exams,Excellent,91,66,51,45,50,5,Cafe,False,41
+952,18,9th,6,"Mathematics, Computer Science, Physics, English, Geography, Chemistry",3.1,Night,Score 90%+,Good,53,61,81,90,45,8,Mixed,False,85
+953,15,College,7,"History, Geography, Economics, Physics, Mathematics, Computer Science, English",4.5,Morning,Semester preparation,Good,50,97,95,45,45,8,Library,True,77
+954,20,10th,4,"Geography, Physics, Biology, Economics",2.2,Morning,Competitive exams,Poor,42,66,70,120,45,3,School,True,61
+955,15,11th,6,"History, Economics, Biology, Chemistry, Computer Science, Geography",4.9,Mixed,Score 90%+,Good,70,95,75,90,30,3,Mixed,True,44
+956,23,College,6,"Chemistry, Mathematics, Physics, Computer Science, Biology, English",9.9,Evening,Semester preparation,Good,94,52,97,120,60,1,Cafe,True,50
+957,22,10th,5,"Biology, History, Computer Science, Geography, Chemistry",3.5,Morning,Semester preparation,Good,69,71,53,45,30,2,Mixed,False,80
+958,25,10th,4,"History, Biology, Physics, Computer Science",4.9,Morning,University entrance,Below Average,61,47,91,45,30,7,Mixed,True,43
+959,22,9th,4,"Chemistry, Computer Science, Geography, English",3.2,Evening,Improve grades,Below Average,68,90,57,90,50,5,Mixed,False,64
+960,23,College,3,"Economics, Computer Science, Chemistry",7.8,Mixed,Improve grades,Good,92,70,80,60,30,9,School,True,46
+961,19,10th,5,"Computer Science, Biology, Chemistry, Physics, History",3.6,Night,Master concepts,Below Average,62,71,88,60,45,1,Library,False,55
+962,16,9th,3,"Chemistry, English, Physics",2.7,Mixed,Semester preparation,Poor,35,81,56,60,30,7,Cafe,False,66
+963,21,12th,4,"Computer Science, Mathematics, Biology, Geography",9.4,Morning,Improve grades,Good,97,95,83,90,45,5,School,True,75
+964,20,12th,7,"English, History, Geography, Economics, Computer Science, Physics, Mathematics",6.9,Afternoon,Score 90%+,Good,81,95,75,30,30,3,Mixed,True,62
+965,21,10th,4,"English, Biology, Mathematics, Psychology",4.6,Afternoon,Competitive exams,Below Average,69,50,81,90,60,7,Cafe,False,60
+966,21,12th,5,"Computer Science, Biology, Economics, English, Mathematics",6.9,Afternoon,Improve grades,Good,71,72,82,90,45,10,Cafe,True,84
+967,25,9th,5,"Biology, Chemistry, History, Economics, Mathematics",3.2,Mixed,Score 90%+,Below Average,65,75,55,45,60,6,Home,True,59
+968,19,College,3,"History, Chemistry, Mathematics",4.1,Afternoon,Pass exams,Average,53,56,100,30,45,4,Home,False,86
+969,25,College,4,"Economics, Mathematics, Psychology, History",7.4,Evening,Pass exams,Good,85,85,63,45,60,4,School,False,50
+970,18,College,5,"Biology, English, Geography, Physics, Mathematics",8.1,Mixed,Semester preparation,Good,95,89,99,90,50,7,School,True,40
+971,21,College,5,"Mathematics, English, Computer Science, Physics, Psychology",4.6,Afternoon,Master concepts,Good,61,97,98,60,30,10,Cafe,False,84
+972,16,11th,3,"Economics, Computer Science, Geography",9.7,Night,Competitive exams,Excellent,87,74,59,120,30,1,School,False,59
+973,15,12th,3,"Psychology, Mathematics, Geography",5.5,Night,Semester preparation,Good,79,79,100,120,60,2,Library,False,47
+974,23,College,5,"History, Mathematics, Computer Science, Chemistry, Biology",9.0,Night,University entrance,Excellent,98,92,86,120,25,10,School,True,54
+975,19,12th,7,"Physics, Geography, Psychology, History, Computer Science, Biology, Economics",6.3,Mixed,Master concepts,Good,67,67,93,45,50,8,School,False,47
+976,18,9th,4,"Psychology, Mathematics, Biology, English",2.3,Mixed,Improve grades,Poor,44,88,87,30,25,2,School,True,66
+977,22,9th,4,"History, Economics, Mathematics, Chemistry",4.0,Night,University entrance,Average,55,41,87,120,60,1,School,False,93
+978,21,9th,7,"English, Geography, Mathematics, History, Biology, Computer Science, Economics",4.1,Night,Master concepts,Good,74,79,76,45,50,8,Library,True,86
+979,16,College,7,"English, Chemistry, Mathematics, Psychology, Computer Science, Geography, Economics",7.2,Night,Score 90%+,Good,87,82,85,45,60,9,School,True,43
+980,24,9th,6,"English, History, Geography, Chemistry, Mathematics, Psychology",6.0,Mixed,Master concepts,Good,82,79,93,120,50,2,School,True,77
+981,23,College,6,"Mathematics, Psychology, English, Economics, History, Chemistry",9.3,Morning,Competitive exams,Excellent,88,77,64,45,50,6,Library,False,78
+982,21,11th,4,"Physics, History, Computer Science, Geography",9.3,Mixed,Master concepts,Good,99,79,73,90,60,10,Cafe,False,46
+983,17,10th,7,"Psychology, History, Computer Science, Geography, Chemistry, Physics, Mathematics",5.4,Afternoon,Semester preparation,Average,75,53,98,120,50,2,Cafe,True,75
+984,16,10th,3,"History, Biology, Psychology",2.4,Night,Semester preparation,Average,55,64,69,45,60,5,Home,False,44
+985,18,College,7,"Computer Science, Physics, Mathematics, English, Economics, History, Biology",7.3,Night,Score 90%+,Excellent,85,76,59,120,60,3,Library,True,47
+986,20,11th,6,"Psychology, History, Computer Science, Geography, Mathematics, Biology",5.1,Night,Improve grades,Average,71,73,100,45,45,1,Mixed,True,45
+987,15,11th,4,"Psychology, Mathematics, Biology, English",8.0,Morning,University entrance,Excellent,82,90,87,60,45,5,Library,True,72
+988,20,12th,4,"History, English, Psychology, Physics",4.1,Afternoon,Master concepts,Good,57,77,75,30,60,10,School,True,87
+989,16,12th,3,"English, History, Computer Science",6.1,Night,Pass exams,Good,66,59,78,30,25,6,School,False,41
+990,18,College,4,"Psychology, Biology, English, Economics",7.1,Afternoon,Master concepts,Good,99,94,52,60,50,9,Mixed,True,50
+991,21,10th,6,"Economics, Geography, Psychology, Computer Science, English, Mathematics",4.0,Night,University entrance,Below Average,72,83,96,45,30,9,Library,True,56
+992,16,College,3,"Computer Science, Biology, Chemistry",8.8,Afternoon,Pass exams,Good,95,89,71,60,25,9,Mixed,True,60
+993,21,11th,5,"Economics, Mathematics, Geography, English, Biology",5.6,Afternoon,Improve grades,Good,79,45,54,60,60,7,Library,False,72
+994,21,9th,4,"Economics, Biology, Physics, Mathematics",5.5,Afternoon,Pass exams,Average,77,88,100,90,45,10,Library,False,72
+995,20,11th,4,"Mathematics, Psychology, English, History",6.1,Morning,Semester preparation,Average,85,79,79,90,45,6,Cafe,True,73
+996,16,9th,3,"Chemistry, Physics, Mathematics",2.7,Evening,Pass exams,Poor,35,99,80,45,25,7,Cafe,True,57
+997,16,11th,7,"English, Psychology, Chemistry, Geography, Biology, Physics, History",9.2,Afternoon,Pass exams,Good,90,50,59,90,50,8,Library,True,62
+998,15,9th,6,"History, Computer Science, Psychology, English, Chemistry, Biology",5.8,Morning,Competitive exams,Average,78,40,52,90,25,5,Cafe,False,72
+999,24,10th,6,"Computer Science, Chemistry, Mathematics, Economics, Psychology, Physics",4.2,Night,Score 90%+,Good,68,95,91,30,30,7,Library,True,81
+1000,24,12th,3,"Economics, Geography, Computer Science",8.1,Afternoon,Competitive exams,Good,93,64,59,30,25,5,Mixed,True,52

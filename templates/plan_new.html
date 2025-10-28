@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Study Plan - StudyBuddy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fa;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            width: 100%;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .header-section h1 {
+            margin-bottom: 0.5rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 0.5rem;
+        }
+
+        /* ML Predictions */
+        .ml-predictions {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .ml-predictions h3 {
+            margin-bottom: 1rem;
+        }
+
+        .prediction-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .prediction-item {
+            background: rgba(255,255,255,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        /* Study Plan Table */
+        .plan-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .plan-section h2 {
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+        .priority-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .priority-weak {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .priority-moderate {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+
+        .priority-strong {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        /* Notes Section */
+        .notes-section {
+            background: #fff9c4;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #fbc02d;
+            margin-bottom: 2rem;
+        }
+
+        .notes-section h3 {
+            color: #f57f17;
+            margin-bottom: 1rem;
+        }
+
+        .notes-section ul {
+            margin-left: 1.5rem;
+        }
+
+        .notes-section li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        /* Charts Section */
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .chart-container {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .chart-container h3 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        /* Buttons */
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: auto;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">
+                <span>📚</span>
+                <span>StudyBuddy</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Header Section -->
+        <div class="header-section">
+            <h1>🎓 Your Personalized Study Plan</h1>
+            <p>Hello, {{ name }}! Here's your AI-generated study schedule</p>
+            <p style="margin-top: 0.5rem; font-size: 0.95rem;">
+                📅 {{ start_date }} to {{ end_date }}
+            </p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">{{ total_subjects }}</div>
+                <div class="stat-label">Total Subjects</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ hours_per_day }}</div>
+                <div class="stat-label">Hours Per Day</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ total_sessions }}</div>
+                <div class="stat-label">Study Sessions</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ study_days }}</div>
+                <div class="stat-label">Study Days</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ total_days }}</div>
+                <div class="stat-label">Total Days</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ leave_days_count }}</div>
+                <div class="stat-label">Leave Days</div>
+            </div>
+        </div>
+
+        <!-- ML Predictions -->
+        {% if ml_predictions %}
+        <div class="ml-predictions">
+            <h3>🤖 AI Predictions & Recommendations</h3>
+            <div class="prediction-grid">
+                <div class="prediction-item">
+                    <strong>Recommended Hours:</strong><br>
+                    {{ ml_predictions.recommended_hours }} hours/day
+                </div>
+                <div class="prediction-item">
+                    <strong>Expected Performance:</strong><br>
+                    {{ ml_predictions.expected_performance }}
+                </div>
+                <div class="prediction-item">
+                    <strong>Confidence Score:</strong><br>
+                    {{ ml_predictions.confidence }}%
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Study Plan Table -->
+        <div class="plan-section">
+            <h2>📅 Your Complete Study Schedule</h2>
+            <p style="color: #666; margin-bottom: 1.5rem;">
+                {{ study_days }} study days planned from {{ start_date }} to {{ end_date }}
+                {% if leave_days_count > 0 %}
+                    ({{ leave_days_count }} leave day{{ 's' if leave_days_count > 1 else '' }} excluded)
+                {% endif %}
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Date</th>
+                        <th>Subject</th>
+                        <th>Duration</th>
+                        <th>Priority</th>
+                        <th>Time Slot</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for session in plan %}
+                    <tr>
+                        <td><strong>{{ session.day }}</strong></td>
+                        <td>{{ session.date }}</td>
+                        <td>{{ session.subject }}</td>
+                        <td>{{ session.duration }} mins</td>
+                        <td>
+                            <span class="priority-badge priority-{{ session.priority }}">
+                                {% if session.priority == 'weak' %}🔴 Weak
+                                {% elif session.priority == 'moderate' %}🟡 Moderate
+                                {% else %}🟢 Strong{% endif %}
+                            </span>
+                        </td>
+                        <td>{{ session.time_slot }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Notes Section -->
+        <div class="notes-section">
+            <h3>📝 Study Tips & Notes</h3>
+            <ul>
+                <li><strong>Focus on Weak Subjects:</strong> We've allocated more time to subjects marked as "Weak" to help you improve.</li>
+                <li><strong>Take Regular Breaks:</strong> Follow the 50-10 rule - study for 50 minutes, take a 10-minute break.</li>
+                <li><strong>Stay Consistent:</strong> Try to study at the same time each day to build a routine.</li>
+                <li><strong>Review Regularly:</strong> Spend the last 10 minutes of each session reviewing what you learned.</li>
+                <li><strong>Your Goal:</strong> {{ goal }}</li>
+                <li><strong>Track Progress:</strong> Mark completed sessions and adjust as needed.</li>
+            </ul>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="charts-grid">
+            <div class="chart-container">
+                <h3>📊 Time Distribution by Subject</h3>
+                <canvas id="subjectChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>📈 Daily Study Hours</h3>
+                <canvas id="dailyChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button onclick="downloadPlan()" class="btn btn-primary">📥 Download Plan</button>
+            <a href="/" class="btn btn-secondary">🔄 Create New Plan</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 StudyBuddy - AI-Powered Study Planner</p>
+        <p>Built with ❤️ for students</p>
+    </footer>
+
+    <script>
+        // Subject Distribution Chart
+        const subjectData = {{ subject_distribution | tojson }};
+        const subjectCtx = document.getElementById('subjectChart').getContext('2d');
+        new Chart(subjectCtx, {
+            type: 'pie',
+            data: {
+                labels: Object.keys(subjectData),
+                datasets: [{
+                    data: Object.values(subjectData),
+                    backgroundColor: [
+                        '#667eea', '#764ba2', '#f093fb', '#4facfe',
+                        '#43e97b', '#fa709a', '#fee140', '#30cfd0'
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        // Daily Hours Chart
+        const dailyData = {{ daily_hours | tojson }};
+        const dailyCtx = document.getElementById('dailyChart').getContext('2d');
+        new Chart(dailyCtx, {
+            type: 'bar',
+            data: {
+                labels: Object.keys(dailyData),
+                datasets: [{
+                    label: 'Study Hours',
+                    data: Object.values(dailyData),
+                    backgroundColor: 'rgba(102, 126, 234, 0.8)',
+                    borderColor: '#667eea',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Hours'
+                        }
+                    }
+                }
+            }
+        });
+
+        // ===== DOWNLOAD PLAN FUNCTION =====
+        function downloadPlan() {
+            // Get the current page content
+            const content = document.documentElement.outerHTML;
+
+            // Create a clean version for download (remove action buttons)
+            const cleanContent = content.replace(
+                /<div class="action-buttons">[\s\S]*?<\/div>/,
+                ''
+            );
+
+            // Create a blob with the HTML content
+            const blob = new Blob([cleanContent], { type: 'text/html' });
+
+            // Create download link
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'StudyBuddy_Plan_{{ name }}_{{ start_date }}.html';
+
+            // Trigger download
+            document.body.appendChild(a);
+            a.click();
+
+            // Cleanup
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            // Show success message
+            alert('✅ Study plan downloaded successfully!\n\nYou can open the downloaded HTML file in any browser.');
+        }
+    </script>
+</body>
+</html>
+

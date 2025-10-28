@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Visualizations - StudyBuddy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .viz-container {
+            max-width: 1400px;
+            margin: 100px auto 50px;
+            padding: 0 20px;
+        }
+        
+        .viz-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .viz-header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        
+        .viz-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .viz-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .viz-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .viz-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .viz-card h3 {
+            margin-top: 15px;
+            color: #2d3748;
+            font-size: 1.2rem;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+            margin: 20px 0;
+        }
+        
+        .back-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .viz-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">StudyBuddy</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/visualizations" class="active">Visualizations</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Visualizations Container -->
+    <div class="viz-container">
+        <div class="viz-header">
+            <h1>📊 Data Visualizations</h1>
+            <p>Insights from 1000+ student study patterns</p>
+        </div>
+
+        {% if visualizations %}
+        <div class="viz-grid">
+            {% for viz in visualizations %}
+            <div class="viz-card">
+                <img src="{{ url_for('static', filename='visualizations/' + viz) }}" alt="{{ viz }}">
+                <h3>{{ viz.replace('_', ' ').replace('.png', '').title() }}</h3>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div style="text-align: center; padding: 50px;">
+            <h2>No visualizations found</h2>
+            <p>Run <code>python train_model.py</code> to generate visualizations</p>
+        </div>
+        {% endif %}
+
+        <div style="text-align: center;">
+            <a href="/" class="back-btn">← Back to Home</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 StudyBuddy - AI-Powered Study Planner. All rights reserved.</p>
+            <p>Built with ❤️ for students everywhere</p>
+        </div>
+    </footer>
+</body>
+</html>
+

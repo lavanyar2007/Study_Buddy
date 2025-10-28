@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudyBuddy - AI-Powered Personalized Study Planner. Generate your perfect weekly study schedule in seconds.">
+    <meta name="keywords" content="study planner, AI study assistant, personalized learning, study schedule">
+    <title>StudyBuddy - AI-Powered Study Planner</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">
+                <span class="logo-icon">🎓</span>
+                <span>StudyBuddy AI</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#planner">Get Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>📚 Welcome to StudyBuddy</h1>
+            <p>Your AI-Powered Personalized Study Planner. Create optimized weekly study schedules tailored to your goals and available time.</p>
+        </div>
+    </section>
+
+    <!-- Image Slider Section -->
+    <section class="slider-container">
+        <div class="slider">
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200&h=400&fit=crop" alt="Student studying with books">
+                <div class="slide-overlay">
+                    <h3>📖 Personalized Learning</h3>
+                    <p>Get a study plan tailored to your unique needs and goals</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&h=400&fit=crop" alt="Laptop and notebook">
+                <div class="slide-overlay">
+                    <h3>⏰ Smart Time Management</h3>
+                    <p>Optimize your study hours for maximum productivity</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&h=400&fit=crop" alt="Group study session">
+                <div class="slide-overlay">
+                    <h3>🎯 Goal-Oriented Planning</h3>
+                    <p>Align your study schedule with your academic objectives</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=1200&h=400&fit=crop" alt="Library books">
+                <div class="slide-overlay">
+                    <h3>📊 Balanced Schedule</h3>
+                    <p>Distribute your study time evenly across all subjects</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev">‹</button>
+            <button class="slider-btn next">›</button>
+        </div>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="container" style="margin: 4rem auto; text-align: center;">
+        <h2 style="font-size: 2.5rem; margin-bottom: 3rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+            ✨ Why Choose StudyBuddy?
+        </h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+            <div style="padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🤖</div>
+                <h3 style="color: #667eea; margin-bottom: 0.5rem;">AI-Powered</h3>
+                <p style="color: #555;">Intelligent algorithms create optimal study schedules</p>
+            </div>
+            <div style="padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">⚡</div>
+                <h3 style="color: #667eea; margin-bottom: 0.5rem;">Instant Results</h3>
+                <p style="color: #555;">Get your personalized plan in seconds</p>
+            </div>
+            <div style="padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+                <h3 style="color: #667eea; margin-bottom: 0.5rem;">Fully Responsive</h3>
+                <p style="color: #555;">Access your plan on any device, anywhere</p>
+            </div>
+            <div style="padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">💾</div>
+                <h3 style="color: #667eea; margin-bottom: 0.5rem;">Save & Track</h3>
+                <p style="color: #555;">Your plans are securely stored in our database</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Planner Form Section -->
+    <section class="form-section" id="planner">
+        <h2>🎯 Create Your Personalized Study Plan</h2>
+        <p style="text-align: center; color: #718096; margin-bottom: 2rem;">
+            Fill in your details below and let our AI generate the perfect study schedule for you!
+        </p>
+        
+        <form id="studyForm" action="/generate" method="POST">
+            <div class="form-group">
+                <label for="name">👤 Your Name</label>
+                <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    placeholder="Enter your full name" 
+                    required
+                    autocomplete="name"
+                >
+                <small>We'll personalize your study plan with your name</small>
+            </div>
+
+            <div class="form-group">
+                <label for="subjects">📚 Subjects to Study</label>
+                <textarea 
+                    id="subjects" 
+                    name="subjects" 
+                    placeholder="e.g., Mathematics, Physics, Chemistry, English, History" 
+                    required
+                ></textarea>
+                <small>Enter subjects separated by commas. You can add as many as you need!</small>
+            </div>
+
+            <div class="form-group">
+                <label for="hours">⏰ Study Hours Per Day</label>
+                <input 
+                    type="number" 
+                    id="hours" 
+                    name="hours" 
+                    placeholder="e.g., 6" 
+                    min="1" 
+                    max="24" 
+                    step="0.5"
+                    required
+                >
+                <small>How many hours can you dedicate to studying each day? (1-24 hours)</small>
+            </div>
+
+            <div class="form-group">
+                <label for="goal">🎯 Your Academic Goal</label>
+                <input 
+                    type="text" 
+                    id="goal" 
+                    name="goal" 
+                    placeholder="e.g., Score 90% in final exams, Prepare for entrance test" 
+                    required
+                >
+                <small>What are you working towards? This helps us motivate you!</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+                ✨ Generate My Study Plan
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 StudyBuddy AI. All rights reserved.</p>
+            <p>Empowering students with AI-driven personalized learning.</p>
+            <p style="margin-top: 1rem;">
+                <a href="https://github.com" target="_blank">GitHub</a> | 
+                <a href="mailto:contact@studybuddy.ai">Contact Us</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
