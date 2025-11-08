@@ -220,6 +220,18 @@ def generate():
         return render_template('error.html',
                              message=f"An error occurred: {str(e)}")
 
+@app.route('/visualizations')
+def visualizations():
+    """Visualizations page"""
+    import os
+    viz_dir = 'static/visualizations'
+    if os.path.exists(viz_dir):
+        visualizations = [f for f in os.listdir(viz_dir) if f.endswith('.png')]
+        visualizations.sort()  # Sort alphabetically
+    else:
+        visualizations = []
+    return render_template('visualizations.html', visualizations=visualizations)
+
 @app.route('/about')
 def about():
     """About page"""

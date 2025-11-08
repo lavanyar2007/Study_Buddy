@@ -5,15 +5,15 @@ StudyBuddy Dataset Summary
 Total Students: 1000
 Total Study Logs: 28000
 
-Average Study Hours/Day: 5.80
-Average Score: 73.53%
-Average Consistency: 70.75%
+Average Study Hours/Day: 5.78
+Average Score: 73.14%
+Average Consistency: 70.45%
 
 Performance Distribution:
-  Average: 221 (22.1%)
-  Below Average: 136 (13.6%)
-  Excellent: 101 (10.1%)
-  Good: 495 (49.5%)
-  Poor: 47 (4.7%)
+  Average: 252 (25.2%)
+  Below Average: 135 (13.5%)
+  Excellent: 92 (9.2%)
+  Good: 489 (48.9%)
+  Poor: 32 (3.2%)
 
 ============================================================

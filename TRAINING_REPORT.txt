@@ -2,37 +2,37 @@
 STUDYBUDDY ML MODEL - TRAINING SUMMARY REPORT
 ======================================================================
 
-Training Date: 2025-10-28 18:42:16
+Training Date: 2025-11-08 22:49:06
 
 DATASET STATISTICS
 ----------------------------------------------------------------------
 Total Students: 1000
-Average Study Hours/Day: 5.80
-Average Score: 73.53%
-Average Consistency: 70.75%
-Average Completion Rate: 74.97%
+Average Study Hours/Day: 5.78
+Average Score: 73.14%
+Average Consistency: 70.45%
+Average Completion Rate: 74.57%
 
 PERFORMANCE DISTRIBUTION
 ----------------------------------------------------------------------
-Good: 495 students (49.5%)
-Average: 221 students (22.1%)
-Below Average: 136 students (13.6%)
-Excellent: 101 students (10.1%)
-Poor: 47 students (4.7%)
+Good: 489 students (48.9%)
+Average: 252 students (25.2%)
+Below Average: 135 students (13.5%)
+Excellent: 92 students (9.2%)
+Poor: 32 students (3.2%)
 
 STUDY PATTERNS
 ----------------------------------------------------------------------
-Night: 223 students (22.3%)
-Mixed: 213 students (21.3%)
-Evening: 191 students (19.1%)
-Afternoon: 190 students (19.0%)
-Morning: 183 students (18.3%)
+Night: 218 students (21.8%)
+Afternoon: 205 students (20.5%)
+Evening: 203 students (20.3%)
+Morning: 192 students (19.2%)
+Mixed: 182 students (18.2%)
 
 KEY INSIGHTS
 ----------------------------------------------------------------------
-High performers study average: 6.89 hrs/day
+High performers study average: 6.93 hrs/day
 Low performers study average: 3.52 hrs/day
-Optimal study hours range: 7.88 hrs/day
+Optimal study hours range: 7.93 hrs/day
 
 ======================================================================
 MODELS TRAINED SUCCESSFULLY

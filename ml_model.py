@@ -78,32 +78,35 @@ class StudyBuddyMLModel:
     def train_hours_predictor(self, df):
         """Train model to predict optimal study hours"""
         print("Training hours predictor...")
-        
+
         # Preprocess
         data = self.preprocess_data(df)
-        
+
         # Prepare features and target
         X, y = self.prepare_features(data, 'hours_per_day')
-        
+
         # Split data
         X_train, X_test, y_train, y_test = train_test_split(
             X, y, test_size=0.2, random_state=42
         )
-        
+
         # Scale features
         X_train_scaled = self.scaler.fit_transform(X_train)
         X_test_scaled = self.scaler.transform(X_test)
-        
+
         # Train model
         self.hours_predictor.fit(X_train_scaled, y_train)
-        
+
         # Evaluate
         y_pred = self.hours_predictor.predict(X_test_scaled)
         mse = mean_squared_error(y_test, y_pred)
         r2 = r2_score(y_test, y_pred)
-        
+
         print(f"Hours Predictor - MSE: {mse:.4f}, R²: {r2:.4f}")
-        
+
+        # Create training and validation cost graphs
+        self.create_cost_graphs(X_train_scaled, y_train, X_test_scaled, y_test)
+
         return mse, r2
     
     def train_performance_classifier(self, df):
@@ -244,26 +247,85 @@ class StudyBuddyMLModel:
         self.is_trained = True
         print(f"Models loaded from {model_dir}/")
     
+    def create_cost_graphs(self, X_train, y_train, X_test, y_test):
+        """Create training and validation cost graphs"""
+        import matplotlib.pyplot as plt
+
+        # Calculate training and validation errors for different numbers of estimators
+        train_errors = []
+        val_errors = []
+        n_estimators_range = range(10, 101, 10)
+
+        for n_est in n_estimators_range:
+            # Train with different number of estimators
+            temp_model = RandomForestRegressor(
+                n_estimators=n_est,
+                max_depth=10,
+                random_state=42
+            )
+            temp_model.fit(X_train, y_train)
+
+            # Training error
+            train_pred = temp_model.predict(X_train)
+            train_mse = mean_squared_error(y_train, train_pred)
+            train_errors.append(train_mse)
+
+            # Validation error
+            val_pred = temp_model.predict(X_test)
+            val_mse = mean_squared_error(y_test, val_pred)
+            val_errors.append(val_mse)
+
+        # Create the plot
+        plt.figure(figsize=(12, 6))
+
+        plt.subplot(1, 2, 1)
+        plt.plot(n_estimators_range, train_errors, 'b-', label='Training Error', linewidth=2)
+        plt.plot(n_estimators_range, val_errors, 'r-', label='Validation Error', linewidth=2)
+        plt.xlabel('Number of Estimators')
+        plt.ylabel('Mean Squared Error')
+        plt.title('Training vs Validation Error')
+        plt.legend()
+        plt.grid(True, alpha=0.3)
+
+        plt.subplot(1, 2, 2)
+        plt.plot(n_estimators_range, train_errors, 'b-', label='Training Error', linewidth=2)
+        plt.plot(n_estimators_range, val_errors, 'r-', label='Validation Error', linewidth=2)
+        plt.xlabel('Number of Estimators')
+        plt.ylabel('Mean Squared Error (Log Scale)')
+        plt.title('Training vs Validation Error (Log Scale)')
+        plt.legend()
+        plt.yscale('log')
+        plt.grid(True, alpha=0.3)
+
+        plt.tight_layout()
+
+        # Save the plot
+        os.makedirs('static/visualizations', exist_ok=True)
+        plt.savefig('static/visualizations/training_validation_cost.png', dpi=300, bbox_inches='tight')
+        plt.close()
+
+        print("✓ Created: training_validation_cost.png")
+
     def get_feature_importance(self):
         """Get feature importance from the hours predictor"""
         if not self.is_trained:
             raise ValueError("Model not trained.")
-        
+
         feature_names = [
-            'age', 'num_subjects', 'grade_level', 
+            'age', 'num_subjects', 'grade_level',
             'study_pattern', 'goal',
             'session_duration', 'break_frequency', 'distraction_level',
             'environment', 'uses_digital_tools'
         ]
-        
+
         importances = self.hours_predictor.feature_importances_
-        
+
         feature_importance = sorted(
             zip(feature_names, importances),
             key=lambda x: x[1],
             reverse=True
         )
-        
+
         return feature_importance
 
 
